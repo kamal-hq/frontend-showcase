@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Playground &amp; Eloquent Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="lab-header">
+      <div>
+        <span class="eyebrow">INTERACTIVE JAVASCRIPT IDE + CHAPTER 2 LAB</span>
+        <h1>JS Playground &amp; Eloquent Lab</h1>
+        <p>Write or edit JavaScript in the live editor, inspect console output instantly, or explore the visual sliders.</p>
+      </div>
+
+      <div class="view-switch" role="tablist" aria-label="Workspace view">
+        <button type="button" class="view-tab active" data-view="editor">Code Runner</button>
+        <button type="button" class="view-tab" data-view="visual">Visual Lab</button>
+      </div>
+    </header>
+
+    <section id="editorView" class="editor-workspace">
+      <div class="exercise-tabs" role="tablist" aria-label="Exercise presets">
+        <button type="button" class="ex-tab active" data-ex="triangle">1. Looping a Triangle</button>
+        <button type="button" class="ex-tab" data-ex="fizzbuzz">2. FizzBuzz</button>
+        <button type="button" class="ex-tab" data-ex="chessboard">3. Chessboard</button>
+        <button type="button" class="ex-tab" data-ex="sandbox">4. Free JS Sandbox</button>
+      </div>
+
+      <div class="ide-grid">
+        <div class="pane">
+          <div class="pane-bar">
+            <strong id="editorTitle">1. Looping a Triangle — Editor</strong>
+            <div class="pane-actions">
+              <button type="button" id="solutionBtn" class="btn-subtle">Load Solution</button>
+              <button type="button" id="resetBtn" class="btn-subtle">Reset</button>
+              <button type="button" id="saveSnippetBtn" class="btn-subtle">Save Snippet</button>
+              <button type="button" id="runBtn" class="btn-run">Run Code (Ctrl+Enter)</button>
+            </div>
+          </div>
+          <p class="prompt-banner" id="exercisePrompt"></p>
+          <textarea
+            id="codeEditor"
+            spellcheck="false"
+            aria-label="JavaScript code editor"
+          ></textarea>
+        </div>
+
+        <div class="pane">
+          <div class="pane-bar">
+            <strong>Console Output</strong>
+            <div class="pane-actions">
+              <span class="run-meta" id="runMeta">Ready</span>
+              <button type="button" id="clearConsoleBtn" class="btn-subtle">Clear</button>
+            </div>
+          </div>
+          <div class="console-screen" id="consoleScreen" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <details class="history-drawer" id="historyDrawer">
+        <summary>
+          <span>Saved Code Snippets (<strong id="historyCount">0</strong>)</span>
+          <small>Stored locally in your browser</small>
+        </summary>
+        <div class="history-list" id="historyList"></div>
+      </details>
+    </section>
+
+    <section id="visualView" class="visual-grid" hidden>
+      <article class="card">
+        <div class="card-head">
+          <h2>1. Looping a Triangle</h2>
+          <span class="badge" id="triLabel">Height: 7</span>
+        </div>
+        <label class="slider-row">
+          <span>Rows</span>
+          <input type="range" id="triRange" min="3" max="14" value="7" />
+        </label>
+        <pre id="triOut"></pre>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>2. FizzBuzz Explorer</h2>
+          <span class="badge" id="fbLabel">Limit: 30</span>
+        </div>
+        <label class="slider-row">
+          <span>Upper Limit</span>
+          <input type="range" id="fbRange" min="15" max="100" value="30" />
+        </label>
+        <div id="fbOut" class="pill-grid"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>3. Chessboard Grid</h2>
+          <span class="badge" id="chessLabel">8 × 8</span>
+        </div>
+        <label class="slider-row">
+          <span>Grid Size</span>
+          <input type="range" id="chessRange" min="4" max="16" value="8" />
+        </label>
+        <pre id="chessOut" class="chess-pre"></pre>
+      </article>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

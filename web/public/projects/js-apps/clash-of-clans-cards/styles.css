@@ -1,0 +1,288 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;0,800;1,500&display=swap");
+
+:root {
+    --carousel-width: 1200px;
+    --carousel-height: 600px;
+    --carousel-padding: 60px;
+    --item-width: 250px;
+    --item-height: 330px;
+    --icon-width: 30px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f2f2f2;
+    font-family: "Rubik", sans-serif;
+}
+
+.carousel {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    background: url(assets/clash-of-clans-background.jpeg) center/cover;
+    overflow: hidden;
+}
+
+.logo {
+    position: absolute;
+    width: 70px;
+    top: var(--carousel-padding);
+    left: var(--carousel-padding);
+    transform: translate(-40%, -40%);
+}
+
+.carousel-bg-wrapper {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-bg {
+    position: absolute;
+    width: 130%;
+    height: 130%;
+    object-fit: contain;
+    object-position: 10% 50%;
+    opacity: 0;
+    transition: 1.25s ease;
+    filter: grayscale(80%);
+}
+
+.carousel-bg-active {
+    opacity: 0.2;
+}
+
+.carousel-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: var(--carousel-width);
+    height: var(--carousel-height);
+    color: #fff;
+    padding: var(--carousel-padding) 0;
+}
+
+.carousel-indicators {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 20px;
+    height: 90%;
+    margin: 0 var(--carousel-padding);
+    font-weight: 600;
+    counter-reset: counter;
+}
+
+.carousel-indicators .line {
+    position: absolute;
+    width: 1px;
+    height: 105%;
+    background: linear-gradient(0deg, #ffffff00, #fff, #ffffff00);
+}
+
+.carousel-indicators .number {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #fff;
+    transition: .5s ease-in-out;
+}
+
+.carousel-indicators .number::before {
+    counter-increment: counter;
+    content: counter(counter);
+    position: absolute;
+    z-index: 5;
+    transition: .75s ease;
+    transform: scale(0);
+    opacity: 0;
+}
+
+.carousel-indicators .number::after {
+    position: absolute;
+    content: "";
+    width: 400%;
+    height: 400%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    transform: rotate(45deg) scale(0);
+    transition: 0.7s ease;
+}
+
+.number.active::before {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.number.active::after {
+    background-color: #fcba3f;
+    transform: rotate(45deg) scale(1);
+}
+
+.carousel-control {
+    position: absolute;
+    bottom: var(--carousel-padding);
+    left: 50%;
+    z-index: 10;
+}
+
+.carousel-control button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.carousel-control button:active {
+    transform: scale(0.8);
+}
+
+.content-wrapper {
+    position: relative;
+    flex: 1;
+    height: 100%;
+}
+
+.content {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: var(--carousel-padding) 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.25s ease;
+}
+
+.content.active {
+    opacity: 1;
+    pointer-events: visible;
+}
+
+.content > * {
+    transition: .75s ease;
+    transform: translateY(var(--item-height));
+    opacity: 0;
+}
+
+.content.active > * {
+    transform: translateY(0);
+    opacity: 1;
+    transition-delay: calc(0.05s * var(--i));
+}
+
+.content .name {
+    font-family: "Rubik", sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.content .describe {
+    font-size: 1rem;
+    font-weight: 500;
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+.content .properties {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 5px;
+    padding-bottom: 20px;
+    font-size: 0.8rem;
+}
+
+.content .properties li {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    width: 50%;
+}
+
+.content .properties li .icon img {
+    width: var(--icon-width);
+    height: var(--icon-width);
+}
+
+.content button {
+    width: 40%;
+    height: 40px;
+    border: none;
+    background-color: #fcba3f;
+    font-family: inherit;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.slide-wrapper {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slide-wrapper .slide {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    transition: 0.75s ease-in-out;
+    transform: translateX(calc(var(--i) * -1 * var(--item-width)));
+}
+
+.item-wrapper {
+    display: flex;
+    align-items: center;
+    width: var(--item-width);
+    height: var(--item-height);
+    transition: 0.75s ease-in-out;
+    filter: grayscale(100%);
+}
+
+.item-wrapper.active {
+    filter: grayscale(0);
+}
+
+.item-wrapper .item {
+    width: 90%;
+    height: 90%;
+    background-color: var(--bg);
+    border-radius: 10px;
+    border: 5px solid #ffffff7f;
+    padding: 10px;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(5px 10px 5px #00000000);
+}

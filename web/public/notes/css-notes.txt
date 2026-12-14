@@ -1,0 +1,578 @@
+CSS 3 COMPLETE STUDY NOTES
+
+CSS 3:
+
+(emmets in vs code)
+
+Level 1:
+
+selector{
+ property:value
+}
+
+1. inline styling:  (it is given most priority)
+i.e, <h1 style="color: red">hello</h1>
+
+2. style tag (in head tag)
+i.e,
+<head>
+   <style>
+      h1 {
+          color: red;
+}
+
+3. external file sheet:
+make a separate file and link it head using link,
+i.e,
+<link rel="stylesheet" href="styles.css">
+
+4. color property:  (foreground/background)
+i.e,
+h1 {
+    color: green;
+}
+
+p {
+   color: blue;
+}
+
+body {
+     background-color: black;
+}
+
+5. color system: (rgb= 0-255)
+red+green=yellow
+red+blue=pink
+blue+green=sky_blue
+red+green+blue=white
+
+red= rgb(255,0,0)
+yellow= (255,255,0), etc
+
+hex= hexadecimal (0 1 2 3 4 5 6 7 8 9 a b c d e f =16)
+red= #ff0000
+green= #00ff00
+blue= #0000ff
+
+6. selectors:
+-universal selector: *{}
+-element selector: h1, p {}
+-id selector: #myid {}
+-class selector: .myclass {}
+
+Practice set 1:
+Q1. Create a simple div with an id "box".
+    Add some text content inside the div.
+    Set its background color to blue.
+
+Q2. Create 3 headings with h1, h2 & h3.
+    Give them all a class "heading" & set the color of "heading" to red.
+
+Q3. Create a button & set its background to:
+    green using css stylesheet
+    blue using <style> tag
+    pink using inline style
+
+text properties:
+i.e,
+p {
+   text-align: right/left/center;
+}
+
+p {
+   text-align: start(left=In english/ right=In urdu);
+}
+
+p {
+   text-align: end(right=In english/ left=In urdu);
+}
+
+7. text decoration:
+i.e,
+p {
+   text-decoration: underline/overline/line-through/none;
+}
+
+p {
+   text-decoration: blue doted/wavy/double underline;
+}
+8. text weight:
+i.e,
+h1 {
+   font-weight:normal/bold/bolder/lighter;
+}
+
+h1 {
+   font-weight:100-900;
+}
+
+9. font-family:(generic/specific)
+i.e,
+
+one {:
+     font-family: arial, 'Segoe UI';
+}
+
+10. units in css:(absolute)
+pixels=px
+96px=1 inch=2.54cm
+i.e,
+* {
+  font-size: 25px;
+}
+
+11. line height:
+i.e,
+p {
+   line-height:20px/normal;
+}
+
+12.text transform:(changes case property)
+i.e,
+p {
+   text-transform: uppercase/lowercase/capitalize/none;
+}
+
+Practice set 2:
+Q1. Create a heading centered on the page with all of its text capitalized by default.
+Q2. Set the font family of all the content in the document to "Time New Roman".
+Q3. Create one div inside another div.
+    Set id & text "outer" for the first one & "inner" for the second one.
+    Set the outer div text size to 25px & inner div text size to 10px.
+
+text-align: left/right/center/start/end;
+text-decoration: underline/overline/line-through/blue doted double underline;
+text-transform: uppercase/lowercase/capitalize/none;
+
+font-size: 25px;
+font-weight: 100-900;
+font-family: arial, 'Segoe UI';
+
+line-height: 20px/normal;
+
+Level 2:
+
+13. Box model:
+1. Height
+2. Width
+3. Border
+4. Padding
+5. Margin
+
+i.e,
+div {
+    height: 100px;
+    width: 100px;
+
+    border-width: 2px;
+    border-style: solid/dotted/dashed/double
+    border-color: black;
+
+  border: 2px solid black;
+
+    border-radius: 10px/50%;
+
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+
+  padding: 1px 2px 3px 4px;
+
+    margin-top:
+    margin-right:
+    margin-bottom:
+    margin-left:
+
+  margin: 10px 20px 30px 40px;
+}
+
+Practice set 3:
+Q1. Create a div with height & width of 100px.
+    Set its background color to green & the border radius to 50%.
+Q2. Create a navbar.
+    25px text, #0f1111 background-color, anchor tags, 200px gap,
+    60px height, #f08804 color for search
+
+14. Display property:
+i.e,
+
+div {
+    display: inline/block/inline-block/none ;
+}
+
+15. Visability property:
+i.e,
+
+div {
+    visibility: hidden;
+}
+
+16. Alpha Channel: (0-1)  control opacity
+RGBA
+  (Light red)       color= rgba(255,0,0,0.5)
+  (Dark red)        color= rgba(255,0,0,1)
+
+Practice set 4:
+Q1. Create a webpage layout with a header, a footer & a content area containing 3 divs.
+    Set the height & width of divs to 100px.
+    (add the previous navbar in the header)
+Q2. Add borders to all the divs.
+Q3. Add a different background color to each div with an opacity of 0.5
+Q4. Give the content area an appropriate height.
+
+Box model
+div{
+    height: 100px;
+    width: 100px;
+
+  border: 2px solid black;
+  padding: 1px 2px 3px 4px;
+  margin: 10px 20px 30px 40px;
+
+    display: inline/block/inline-block/none ;
+
+    visibility: hidden;
+}
+
+RGBA
+  (Light red)       color= rgba(255,0,0,0.5)
+  (Dark red)        color= rgba(255,0,0,1)
+
+Level 3:
+17. units in css:(relative)
+%: It's often used to define a size as a relative to an element's parent object.
+em: relative to "Font size" of the "parent", in the case of typographical properties like "font size" and
+    "Font size" of the element itsetf, in the case of other properties like "Width"
+rem(Root em): relative to "Font size" of "root element"
+vh: relative to 1% viewport height
+vw: relative to 1% viewport width
+i.e,
+<div id=box1>
+    box 1
+      <div id=box2>
+         box2
+      </div>
+</div>
+
+box1 {:
+      font-size: 10px;
+}
+
+box2 {:
+      font-size: 2em;  (output will be 20px as 10px*2em=20px)
+      width: 5em;      (output will be 100px as 20px*5em=100px)
+      width: 5rem;     (output will be 80px as 16px*5rem=80px)
+      height: 50vh     (It will cover 50% of my scree height)
+      width: 100vw     (It will cover 100% of my screen width)
+}
+
+18. Position property: (static/relative/absolute/fixed/sticky)
+                       (top/right/bottom/left/z-index)
+div {
+    position: static;
+    position: relative;
+    position: absolute;
+    position: fixed;
+    position: sticky;
+
+    top:
+    right:
+    bottom:
+    left:
+    z-index: (related to overlap)
+}
+
+19. Background image/size property:
+i.e,
+
+box {:
+     background-image: url("image.jpg");
+     background-size: cover/contain/auto;
+     background-repeat: no-repeat;
+}
+
+Practice set 5:
+Q's: Create the following layout using the html.
+     Give the div a height,width & some background image.
+     Use the appropriate position property fot the div element to place it at the right end of the page.(The div should not move even on scroll)
+
+Relative units: (%, em, rem, vh, vw)
+Position/Background-image property:
+div {
+    position: static;
+    position: relative;
+    position: absolute;
+    position: fixed;
+    position: sticky;
+
+    top:
+    right:
+    bottom:
+    left:
+    z-index: (related to overlap)
+
+     background-image: url("image.jpg");
+     background-size: cover/contain/auto;
+     background-repeat: no-repeat;
+}
+
+Level 4:
+20. Flex Box:  (main-axis / cross axis)
+It is a one dimension layout method for arranging items in rows and columns.
+
+Flex Box Properties:
+
+       display: flex;
+       flex-direction: row/row-reverse/column/column-reverse;
+       justify-content: flex-start/flex-end/center/space-around/space-between/space-evenly;
+       flex-wrap: wrap;
+       align-items: center/flex-start/flex-end;
+       align-content: center/flex-start/flex-end;
+       align-self: center/flex-start/flex-end;
+       flex-grow: 1;
+       flex-shrink:4;
+
+i.e,
+
+<style>
+
+body {
+     text-align: center;
+}
+
+div{
+   height: 100px;
+   width: 100px;
+   display: inline-block;
+   border: 2px solid black;
+}
+
+container {:
+           width: 800px;
+           height: 200px;
+           display: flex;
+}
+
+box1 {:
+       background-color: aqua;
+}
+
+box2 {:
+       background-color: red;
+}
+
+box3 {:
+       background-color: blue;
+}
+
+box4 {:
+       background-color: brown;
+}
+
+box5 {:
+       background-color: green;
+}
+
+</style>
+
+<body>
+<h1>Flexbox Playground</h1>
+<div id="container">
+        <div id="box1">box1</div>
+        <div id="box2">box2</div>
+        <div id="box3">box3</div>
+        <div id="box4">box4</div>
+        <div id="box5">box5</div>
+</div>
+</body>
+
+Practice set 6:
+Q1. Create a nav bar with 4 options in the form of anchor tags inside list items.
+    Now, use flexbox to place them all spaced equaly in a single line.
+Q2. Use flexbox to center one div inside another div.
+Q3. Which has higher priority - align-items or align-self?
+
+21. Media queries:  (Helps to create a responsive website)
+i.e,
+
+<style>
+div {
+     height: 100px;
+     width:100px;
+     background-color: rgb(0,255,255);
+}
+
+@media(width: 600px){
+      div {
+          background-color: red;
+   }
+}
+
+@media(min-width: 400px) and (max-width: 500px){
+      div {
+          background-color: rgb(0,255,0);
+   }
+}
+
+</style>
+
+Practice set 7:
+Q's. Add a media Query to implement the following:
+     The color of a div changes to green for viewport width less than 300px
+     The color of a div changes to pink for width between 300px & 400px
+     The color of a div changes to red for width between 400px & 600px
+     The color of a div changes to blue for width above 600px
+
+     Flex Box Properties:  (main-axis / cross axis)
+
+       display: flex;
+
+       flex-direction: row/row-reverse/column/column-reverse;
+       flex-wrap: wrap;
+       flex-grow: 1;
+       flex-shrink:4;
+
+       align-items: center/flex-start/flex-end;
+       align-content: center/flex-start/flex-end;
+       align-self: center/flex-start/flex-end;
+
+       justify-content: flex-start/flex-end/center/space-around/space-between/space-evenly;
+
+     Media queries:  (Helps to create a responsive website)
+
+       @media(min-width: 400px) and (max-width: 500px){
+                     div {
+                          background-color: rgb(0,255,0);
+                         }
+       }
+
+Level 5:
+22. Transitions:  (pseudo-class)
+
+    transition-property: font-size/width;
+    transition-duration: 2s/4ms;
+    transition-timing-function: ease-in/ease-out/linear/steps;
+    transition-delay: 2s/4ms;
+
+div {
+    height: 100px;
+    weidth: 100px;
+    background-color: orange;
+    border: 2px solid black;
+    transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: steps(3);
+    transition-delay: 1s;
+}
+
+div:hover {
+           background-color: rgb(0,255,0);
+           color: rgb(255,255,255);
+           font-size: 20px;
+}
+
+div:active {
+           background-color: rgb(0,255,255);
+           color: rgb(255,50,255);
+}
+
+transition: font-size 2s ease-in-out 0.2s;  (Shorthand)
+   (property name|duration|timing function|delay)
+
+23. Transform property:  (2D & 3D transform)
+
+transform: rotate(45deg);
+
+              rotate: x (45deg);
+              rotate: y (45deg);
+              rotate: z (45deg);
+
+transform: scale(2) / (1,2);
+
+   transform: scaleX(2);
+   transform: scaleY(2);
+
+transform: translate(50px) / (20px,50px);
+
+   transform: translateX(50px)
+   transform: translateY(50px)
+
+transform: skew(90deg);
+
+24. Animation:
+
+@keyframes myName {
+                 from {font-size: 20px;
+                       background-color: red};
+                 to {font-size: 40px;
+                     background-color: yellow};
+}
+
+Animation property:
+
+   Animation-name: myName;
+   Animation-duration: 3s;
+   Animation-timing-function: ease in;
+   Animation-delay: 1s;
+   Animation-iteration-count: infinite;
+   Animation-direction: normal/reverse/alternate/alternate-reverse;
+
+animation: myName 2s ease-in 0s infinite normal; (shorthand)
+
+% in animation:
+
+@keyframes myName {
+                 0% {font-size: 20px;
+                       background-color: red};
+                 50% {background-color: blue:
+                    }
+                 100% {font-size: 40px;
+                     background-color: yellow};
+}
+
+Practice set 8:
+Q's. Create a simple loader using CSS
+Step1:  createbabdiv with circular shape & a thick border from one end
+        (top/bottom/right)
+Step2:  To make it spin create an animation which transforms it from O deg to 360deg
+Step3:  Add the animation property to the loader with infinate duration
+
+transition: font-size 2s ease-in-out 0.2s;  (Shorthand)
+   (property name|duration|timing function|delay)
+
+div:hover {
+           background-color: rgb(0,255,0);
+           color: rgb(255,255,255);
+           font-size: 20px;
+}
+
+div:active {
+           background-color: rgb(0,255,255);
+           color: rgb(255,50,255);
+}
+
+transform: rotate/scale/translate/skew (45deg);
+
+              rotate: x (45deg);
+              rotate: y (45deg);
+              rotate: z (45deg);
+
+              transform: scaleX(2);
+              transform: scaleY(2);
+
+              transform: translateX(50px)
+              transform: translateY(50px)
+
+animation: myName 2s ease-in 0s infinite normal; (shorthand)
+
+@keyframes myName {
+                 0% {font-size: 20px;
+                       background-color: red};
+                 50% {background-color: blue:
+                    }
+                 100% {font-size: 40px;
+                     background-color: yellow};
+}
+
+Project:

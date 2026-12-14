@@ -1,0 +1,1047 @@
+PYTHON, JAVASCRIPT, CSS & HTML REFERENCE
+
+Variables and Data Types
+
+1. Integer: x = 5; print(x)  # Output: 5
+2. Float: x = 3.14; print(x)  # Output: 3.14
+3. String: name = 'John'; print(name)  # Output: John
+4. Boolean: isAdmin = True; print(isAdmin)  # Output: True
+5. List: fruits = ['apple', 'banana']; print(fruits)  # Output: ['apple', 'banana']
+6. Tuple: numbers = (1, 2, 3); print(numbers)  # Output: (1, 2, 3)
+7. Dictionary: person = {'name': 'John', 'age': 30}; print(person)  # Output: {'name': 'John', 'age': 30}
+8. Set: colors = {'red', 'green', 'blue'}; print(colors)  # Output: {'red', 'green', 'blue'}
+
+Operators
+
+1. Arithmetic: x = 5 + 3; print(x)  # Output: 8
+2. Comparison: x = 5; y = 3; print(x > y)  # Output: True
+3. Logical: x = True; y = False; print(x and y)  # Output: False
+4. Assignment: x = 5; x += 3; print(x)  # Output: 8
+
+Control Structures
+
+1. If-else:
+
+x = 5
+if x > 10:
+    print("x is greater than 10")
+else:
+    print("x is less than or equal to 10")
+
+1. For loop:
+
+fruits = ['apple', 'banana']
+for fruit in fruits:
+    print(fruit)
+
+1. While loop:
+
+i = 0
+while i < 5:
+    print(i)
+    i += 1
+
+Functions
+
+1. Function definition:
+
+def greet(name):
+    print(f"Hello, {name}!")
+
+greet("John")
+
+1. Function arguments:
+
+def greet(name, age):
+    print(f"Hello, {name}! You are {age} years old.")
+
+greet("John", 30)
+
+Data Structures
+
+1. List methods:
+
+fruits = ['apple', 'banana']
+fruits.append('orange')
+print(fruits)  # Output: ['apple', 'banana', 'orange']
+
+1. Dictionary methods:
+
+person = {'name': 'John', 'age': 30}
+person['age'] = 31
+print(person)  # Output: {'name': 'John', 'age': 31}
+
+1. Set methods:
+
+colors = {'red', 'green', 'blue'}
+colors.add('yellow')
+print(colors)  # Output: {'red', 'green', 'blue', 'yellow'}
+
+File Input/Output
+
+1. Read file:
+
+with open('file.txt', 'r') as file:
+    content = file.read()
+print(content)
+
+1. Write file:
+
+with open('file.txt', 'w') as file:
+    file.write('Hello, World!')
+
+Exceptions
+
+1. Try-except block:
+
+try:
+    x = 5 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+
+1. Raise exception:
+
+raise ValueError("Invalid input")
+
+Modules
+
+1. Import module: import math; print(math.sqrt(16))  # Output: 4.0
+
+2. Import specific function: from math import sqrt; print(sqrt(16))  # Output: 4.0
+
+Object-Oriented Programming
+
+1. Class definition:
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+person = Person("John", 30)
+print(person.name)  # Output: John
+
+1. Object creation:
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+person = Person("John", 30)
+print(person.age)  # Output: 30
+
+Regular Expressions
+
+1. Import re module: import re; print(re.search('pattern', 'string'))
+
+Variables and Data Types
+
+- Integers: x = 5
+- Floats: x = 3.14
+- Strings: name = 'John' or name = "John"
+- Boolean: isAdmin = True
+- List: fruits = ['apple', 'banana']
+- Tuple: numbers = (1, 2, 3)
+- Dictionary: person = {'name': 'John', 'age': 30}
+- Set: colors = {'red', 'green', 'blue'}
+
+Operators
+
+- Arithmetic: +, -, *, /, %, **
+- Comparison: ==, !=, >, <, >= , <=
+- Logical: and, or, not
+- Assignment: =, +=, -=, *=, /=, %= , **=
+- Membership: in, not in
+- Identity: is, is not
+
+Control Structures
+
+- If-else:
+
+x = 5
+if x > 10:
+    print("x is greater than 10")
+else:
+    print("x is less than or equal to 10")
+
+- For loop:
+
+fruits = ['apple', 'banana']
+for fruit in fruits:
+    print(fruit)
+
+- While loop:
+
+i = 0
+while i < 5:
+    print(i)
+    i += 1
+
+- Break and Continue:
+
+for i in range(5):
+    if i == 3:
+        break
+    print(i)
+
+for i in range(5):
+    if i == 3:
+        continue
+    print(i)
+
+Functions
+
+- Function definition:
+
+def greet(name):
+    print(f"Hello, {name}!")
+
+- Function call:
+
+greet("John")
+
+- Function arguments:
+
+def greet(name, age):
+    print(f"Hello, {name}! You are {age} years old.")
+
+greet("John", 30)
+
+Data Structures
+
+- List methods:
+
+    - Append: fruits.append('orange')
+    - Insert: fruits.insert(0, 'mango')
+    - Remove: fruits.remove('banana')
+    - Sort: fruits.sort()
+    - Reverse: fruits.reverse()
+    - Index: fruits.index('apple')
+    - Count: fruits.count('apple')
+    - Extend: fruits.extend(['mango', 'pineapple'])
+
+- Dictionary methods:
+
+    - Get: person['name']
+    - Update: person['age'] = 31
+    - Delete: del person['age']
+    - Keys: person.keys()
+    - Values: person.values()
+    - Items: person.items()
+
+- Set methods:
+
+    - Add: colors.add('yellow')
+    - Remove: colors.remove('red')
+    - Union: colors.union({'green', 'blue'})
+    - Intersection: colors.intersection({'green', 'blue'})
+    - Difference: colors.difference({'green', 'blue'})
+
+File Input/Output
+
+- Read file:
+
+with open('file.txt', 'r') as file:
+    content = file.read()
+
+- Write file:
+
+with open('file.txt', 'w') as file:
+    file.write('Hello, World!')
+
+Exceptions
+
+- Try-except block:
+
+try:
+    x = 5 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+
+- Raise exception:
+
+raise ValueError("Invalid input")
+
+Modules
+
+- Import module: import math
+- Use module function: math.sqrt(16)
+- Import specific function: from math import sqrt
+- Import all functions: from math import *
+
+Object-Oriented Programming
+
+- Class definition:
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+- Object creation:
+
+person = Person("John", 30)
+
+- Attributes:
+
+person.name = "Jane"
+
+- Methods:
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def greet(self):
+        print(f"Hello, {self.name}!")
+
+Here are examples for each JavaScript concept:
+
+Variables and Data Types
+
+1. Number: let x = 5;
+2. String: let name = 'John';
+3. Boolean: let isAdmin = true;
+4. Array: let fruits = ['apple', 'banana'];
+5. Object: let person = {name: 'John', age: 30};
+6. Null: let x = null;
+7. Undefined: let x;
+
+Operators
+
+1. Arithmetic: let x = 5 + 3;
+2. Comparison: let isValid = 5 === 5;
+3. Logical: let isValid = true && false;
+4. Assignment: let x = 5; x += 3;
+
+Control Structures
+
+1. If-else:
+
+let x = 5;
+if (x > 10) {
+  console.log('x is greater than 10');
+} else {
+  console.log('x is less than or equal to 10');
+}
+
+1. Switch:
+
+let day = 'Monday';
+switch (day) {
+  case 'Monday':
+    console.log('Today is Monday');
+    break;
+  case 'Tuesday':
+    console.log('Today is Tuesday');
+    break;
+  default:
+    console.log('Today is not Monday or Tuesday');
+}
+
+1. For loop:
+
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+
+1. While loop:
+
+let i = 0;
+while (i < 5) {
+  console.log(i);
+  i++;
+}
+
+Functions
+
+1. Function declaration:
+
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
+greet('John');
+
+1. Function expression:
+
+let greet = function(name) {
+  console.log(`Hello, ${name}!`);
+};
+greet('John');
+
+1. Arrow function:
+
+let greet = (name) => {
+  console.log(`Hello, ${name}!`);
+};
+greet('John');
+
+Arrays
+
+1. Create array: let fruits = ['apple', 'banana'];
+2. Indexing: console.log(fruits[0]);
+3. Length: console.log(fruits.length);
+4. Push: fruits.push('orange');
+5. Pop: fruits.pop();
+
+Objects
+
+1. Create object: let person = {name: 'John', age: 30};
+2. Properties: console.log(person.name);
+3. Methods:
+
+let person = {
+  name: 'John',
+  age: 30,
+  greet: function() {
+    console.log(`Hello, my name is ${this.name}!`);
+  }
+};
+person.greet();
+
+DOM and Events
+
+1. Select element: let element = document.getElementById('myElement');
+2. Create element: let element = document.createElement('div');
+3. Add event listener:
+
+let button = document.getElementById('myButton');
+button.addEventListener('click', function() {
+  console.log('Button clicked!');
+});
+
+Advanced Topics
+
+1. Closure:
+
+function outer() {
+  let x = 10;
+  function inner() {
+    console.log(x);
+  }
+  return inner;
+}
+let innerFunc = outer();
+innerFunc();
+
+1. Hoisting:
+
+x = 10;
+var x;
+console.log(x); // 10
+
+1. Prototypes:
+
+function Person(name) {
+  this.name = name;
+}
+Person.prototype.greet = function() {
+  console.log(`Hello, my name is ${this.name}!`);
+};
+let person = new Person('John');
+person.greet();
+
+JavaScript Libraries and Frameworks
+
+1. jQuery:
+
+$(document).ready(function() {
+  console.log('Document ready!');
+});
+
+1. React:
+
+import React from 'react';
+function App() {
+  return <h1>Hello, World!</h1>;
+}
+
+Here are examples for each JavaScript concept:
+
+Variables and Data Types
+
+1. Number: let x = 5;
+2. String: let name = 'John';
+3. Boolean: let isAdmin = true;
+4. Array: let fruits = ['apple', 'banana'];
+5. Object: let person = {name: 'John', age: 30};
+6. Null: let x = null;
+7. Undefined: let x;
+
+Operators
+
+1. Arithmetic: let x = 5 + 3;
+2. Comparison: let isValid = 5 === 5;
+3. Logical: let isValid = true && false;
+4. Assignment: let x = 5; x += 3;
+
+Control Structures
+
+1. If-else:
+
+let x = 5;
+if (x > 10) {
+  console.log('x is greater than 10');
+} else {
+  console.log('x is less than or equal to 10');
+}
+
+1. Switch:
+
+let day = 'Monday';
+switch (day) {
+  case 'Monday':
+    console.log('Today is Monday');
+    break;
+  case 'Tuesday':
+    console.log('Today is Tuesday');
+    break;
+  default:
+    console.log('Today is not Monday or Tuesday');
+}
+
+1. For loop:
+
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+
+1. While loop:
+
+let i = 0;
+while (i < 5) {
+  console.log(i);
+  i++;
+}
+
+Functions
+
+1. Function declaration:
+
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
+greet('John');
+
+1. Function expression:
+
+let greet = function(name) {
+  console.log(`Hello, ${name}!`);
+};
+greet('John');
+
+1. Arrow function:
+
+let greet = (name) => {
+  console.log(`Hello, ${name}!`);
+};
+greet('John');
+
+Arrays
+
+1. Create array: let fruits = ['apple', 'banana'];
+2. Indexing: console.log(fruits[0]);
+3. Length: console.log(fruits.length);
+4. Push: fruits.push('orange');
+5. Pop: fruits.pop();
+
+Objects
+
+1. Create object: let person = {name: 'John', age: 30};
+2. Properties: console.log(person.name);
+3. Methods:
+
+let person = {
+  name: 'John',
+  age: 30,
+  greet: function() {
+    console.log(`Hello, my name is ${this.name}!`);
+  }
+};
+person.greet();
+
+DOM and Events
+
+1. Select element: let element = document.getElementById('myElement');
+2. Create element: let element = document.createElement('div');
+3. Add event listener:
+
+let button = document.getElementById('myButton');
+button.addEventListener('click', function() {
+  console.log('Button clicked!');
+});
+
+Advanced Topics
+
+1. Closure:
+
+function outer() {
+  let x = 10;
+  function inner() {
+    console.log(x);
+  }
+  return inner;
+}
+let innerFunc = outer();
+innerFunc();
+
+1. Hoisting:
+
+x = 10;
+var x;
+console.log(x); // 10
+
+1. Prototypes:
+
+function Person(name) {
+  this.name = name;
+}
+Person.prototype.greet = function() {
+  console.log(`Hello, my name is ${this.name}!`);
+};
+let person = new Person('John');
+person.greet();
+
+JavaScript Libraries and Frameworks
+
+1. jQuery:
+
+$(document).ready(function() {
+  console.log('Document ready!');
+});
+
+1. React:
+
+import React from 'react';
+function App() {
+  return <h1>Hello, World!</h1>;
+}
+
+Here are examples for each CSS property:
+
+Color Properties
+
+- color: text color
+
+p { color: #666; }
+
+- background-color: element background color
+
+div { background-color: #f2f2f2; }
+
+- opacity: transparency level (0-1)
+
+img { opacity: 0.5; }
+
+Typography Properties
+
+- font-size: text size
+
+h1 { font-size: 36px; }
+
+- font-family: text font
+
+body { font-family: Arial, sans-serif; }
+
+- font-weight: text boldness
+
+strong { font-weight: bold; }
+
+Layout Properties
+
+- width: element width
+
+div { width: 500px; }
+
+- height: element height
+
+img { height: 300px; }
+
+- margin: element spacing
+
+p { margin: 20px; }
+
+- padding: element padding
+
+div { padding: 20px; }
+
+Border Properties
+
+- border-style: border style
+
+div { border-style: solid; }
+
+- border-width: border width
+
+p { border-width: 2px; }
+
+- border-color: border color
+
+img { border-color: #666; }
+
+Background Properties
+
+- background-image: background image
+
+body { background-image: url('image.jpg'); }
+
+- background-repeat: background repeat
+
+div { background-repeat: no-repeat; }
+
+Positioning Properties
+
+- position: positioning type
+
+div { position: relative; }
+
+- top: top offset
+
+img { top: 20px; }
+
+- right: right offset
+
+div { right: 30px; }
+
+Flexbox Properties
+
+- display: display type
+
+div { display: flex; }
+
+- flex-direction: flex direction
+
+div { flex-direction: row; }
+
+- justify-content: horizontal alignment
+
+div { justify-content: center; }
+
+Grid Properties
+
+- display: display type
+
+div { display: grid; }
+
+- grid-template-columns: grid columns
+
+div { grid-template-columns: repeat(3, 1fr); }
+
+- grid-gap: grid spacing
+
+div { grid-gap: 20px; }
+
+Transition and Animation Properties
+
+- transition: transition effect
+
+button { transition: background-color 0.5s; }
+
+- animation: animation effect
+
+div { animation: spin 2s linear infinite; }
+
+Media Queries
+
+- @media screen and (max-width: 768px)
+
+@media screen and (max-width: 768px) {
+  body { font-size: 16px; }
+}
+
+Let me know if you'd like more examples!
+
+Here's a comprehensive CSS cheat sheet:
+
+Selectors
+
+- Universal: *
+- Element: h1, p, div
+- Class: .class-name
+- ID: #id-name
+- Attribute: [attribute]
+- Pseudo-class: :hover, :active
+- Pseudo-element: ::before, ::after
+
+Properties
+
+- Color: color, background-color
+- Typography: font-size, font-family, font-weight
+- Layout: width, height, margin, padding
+- Border: border-style, border-width, border-color
+- Background: background-image, background-repeat
+- Positioning: position, top, right, bottom, left
+
+Values
+
+- Colors: #hex, rgb(), rgba()
+- Lengths: px, em, rem, %
+- Strings: "text"
+- Keywords: inherit, initial, unset
+
+Box Model
+
+- Content box: width, height
+- Padding box: padding
+- Border box: border
+- Margin box: margin
+
+Display
+
+- block
+- inline
+- inline-block
+- flex
+- grid
+- table
+
+Positioning
+
+- static
+- relative
+- absolute
+- fixed
+- sticky
+
+Flexbox
+
+- display: flex
+- flex-direction
+- flex-wrap
+- justify-content
+- align-items
+- flex-grow
+- flex-shrink
+
+Grid
+
+- display: grid
+- grid-template-columns
+- grid-template-rows
+- grid-gap
+- justify-items
+- align-items
+
+Transitions and Animations
+
+- transition: property duration timing-function
+- animation: name duration timing-function
+
+Media Queries
+
+- @media screen and (max-width: 768px)
+- @media print
+
+Preprocessors
+
+- Sass (SCSS)
+- Less
+- Stylus
+
+CSS3 Features
+
+- Border-radius
+- Box-shadow
+- Text-shadow
+- Gradient
+- Transform
+- Transition
+- Animation
+
+This cheat sheet covers most CSS
+
+Here's a detailed HTML cheat sheet:
+
+Basic Structure
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Page Title</title>
+</head>
+<body>
+  <!-- Content -->
+</body>
+</html>
+
+HTML Tags
+
+Headings
+
+- h1 - h6 (largest to smallest)
+- h1: Main heading
+- h2: Subheading
+- h3: Sub-subheading
+
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+
+Paragraphs
+
+- p: Paragraph
+- span: Inline text container
+
+<p>This is a paragraph.</p>
+<span>This is inline text.</span>
+
+Links
+
+- a (anchor)
+- href: Hyperlink reference
+- target: Link target (e.g., _blank, _self)
+
+<a href="https://www.example.com">Link Text</a>
+
+Images
+
+- img
+- src: Image source
+- alt: Image alternative text
+
+<img src="image.jpg" alt="Image Description">
+
+Lists
+
+- ul (unordered list)
+- ol (ordered list)
+- li (list item)
+
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+
+<ol>
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ol>
+
+Tables
+
+- table
+- tr (table row)
+- td (table data)
+- th (table header)
+- colspan: Column span
+- rowspan: Row span
+
+<table>
+  <tr>
+    <th>Header 1</th>
+    <th>Header 2</th>
+  </tr>
+  <tr>
+    <td>Cell 1</td>
+    <td>Cell 2</td>
+  </tr>
+</table>
+
+Forms
+
+- form
+- input
+- textarea
+- select
+- option
+- button
+- label
+- placeholder
+
+<form>
+  <input type="text" name="name" placeholder="Name">
+  <textarea name="message">Message</textarea>
+  <select name="options">
+    <option value="option1">Option 1</option>
+    <option value="option2">Option 2</option>
+  </select>
+  <button type="submit">Submit</button>
+</form>
+
+Semantic HTML
+
+- header
+- nav
+- main
+- section
+- article
+- aside
+- footer
+
+<header>Header Content</header>
+<nav>Navigation</nav>
+<main>Main Content</main>
+<section>Section Content</section>
+<article>Article Content</article>
+<aside>Aside Content</aside>
+<footer>Footer Content</footer>
+
+Attributes
+
+- id
+- class
+- style
+- href
+- src
+- alt
+- title
+- target
+- rel
+
+<div id="myDiv" class="myClass" style="color: red;">Content</div>
+
+Event Attributes
+
+- onclick
+- onmouseover
+- onmouseout
+- onkeydown
+- onkeyup
+- onsubmit
+- onreset
+
+<button onclick="alert('Clicked!')">Click Me</button>
+
+Media
+
+- audio
+- video
+- source
+- track
+
+<audio controls>
+  <source src="audio.mp3" type="audio/mp3">
+</audio>
+
+<video controls>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+Canvas and SVG
+
+- canvas
+- svg
+- rect
+- circle
+- ellipse
+- line
+- polygon
+- polyline
+
+<canvas id="myCanvas" width="400" height="200"></canvas>
+
+<svg width="400" height="200">
+  <rect x="50" y="50" width="100" height="100" fill="red" />
+</svg>
+
+Accessibility
+
+- aria-label
+- aria-describedby
+- role
+
+<button aria-label="Close">X</button>
+
+This cheat sheet covers most HTML elements and attributes.

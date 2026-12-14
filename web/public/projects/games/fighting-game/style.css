@@ -1,0 +1,269 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 16px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 20%, #171d29 0%, #090b10 72%);
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.Arena-Shell {
+  width: min(1024px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Top-Toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(15, 20, 30, 0.88);
+}
+
+.Title-Badge {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.Title-Badge .Dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff6b35;
+  box-shadow: 0 0 10px #ff6b35;
+}
+
+.Toolbar-Actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.Mode-Switch {
+  display: flex;
+  padding: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 7px;
+  background: #0a0d14;
+}
+
+.Mode-Switch button,
+.Tool-Btn {
+  border: 0;
+  border-radius: 5px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.Mode-Switch button.active {
+  background: #38bdf8;
+  color: #08111b;
+}
+
+.Tool-Btn {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+  background: #141b29;
+}
+
+.Tool-Btn:hover {
+  border-color: #ff6b35;
+  color: #fff;
+}
+
+.Main-Container {
+  position: relative;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  background: #0b0e14;
+}
+
+.Main-Container canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.Sub-Container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  pointer-events: none;
+}
+
+.Fighter-Side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.Fighter-Label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+}
+
+.Fighter-Label strong {
+  color: #f8fafc;
+}
+
+.Fighter-Label span {
+  color: #cbd5e1;
+  font-variant-numeric: tabular-nums;
+}
+
+.Timer {
+  background: rgba(10, 14, 22, 0.9);
+  color: #f8fafc;
+  height: 52px;
+  width: 78px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.78);
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.Enemy-Health,
+.Player-Health {
+  position: relative;
+  width: 100%;
+  height: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 5px;
+  overflow: hidden;
+  background: #7f1d1d;
+}
+
+.Player-Health {
+  display: flex;
+  justify-content: flex-end;
+}
+
+#enemyHealth,
+#playerHealth {
+  background: #991b1b;
+  height: 100%;
+  width: 100%;
+}
+
+.enemyHealthBar {
+  position: absolute;
+  background: linear-gradient(90deg, #818cf8, #6366f1);
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transition: width 0.25s ease;
+}
+
+.playerHealthBar {
+  position: absolute;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  transition: width 0.25s ease;
+}
+
+.Message {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+  font-size: clamp(26px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.85);
+  background: rgba(6, 9, 14, 0.62);
+  backdrop-filter: blur(3px);
+  display: none;
+}
+
+.Restart-Btn {
+  padding: 11px 24px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: #ff6b35;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.Restart-Btn:hover {
+  background: #ff5214;
+  transform: translateY(-1px);
+}
+
+.Controls-HUD {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 9px 14px;
+  background: #0d121d;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .Fighter-Label span {
+    display: none;
+  }
+  .Timer {
+    width: 60px;
+    height: 44px;
+    font-size: 17px;
+  }
+  .Enemy-Health,
+  .Player-Health {
+    height: 18px;
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Fighting Game",
+    "category": "Games",
+    "description": "Two-player or 1P vs AI pixel-art arena fighter with Samurai Mack and Kenji sprites, light/heavy attacks, and hit sparks.",
+    "year": 2025,
+    "tags": ["javascript", "canvas", "game"],
+    "path": "/projects/games/fighting-game/index.html",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Tic-Tac-Toe",
+    "category": "Games",
+    "description": "Interactive two-player Tic-Tac-Toe game with win detection and clean round reset.",
+    "year": 2024,
+    "tags": ["javascript", "game"],
+    "path": "/projects/games/tic-tac-toe/index.html",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Rock Paper Scissors",
+    "category": "Games",
+    "description": "Browser Rock-Paper-Scissors arena against computer moves with live score tracking.",
+    "year": 2024,
+    "tags": ["javascript", "game"],
+    "path": "/projects/games/rock-paper-scissors/index.html",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Number Guessing Game",
+    "category": "Games",
+    "description": "Interactive number guessing game with difficulty tiers, hot/cold proximity radar, and best-score persistence.",
+    "year": 2024,
+    "tags": ["javascript", "game"],
+    "path": "/projects/games/number-guessing/index.html",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "JS Playground & Eloquent Lab",
+    "category": "JS Apps",
+    "description": "Live JavaScript code editor and console runner paired with saved snippet history and Eloquent JS visual labs.",
+    "year": 2025,
+    "tags": ["javascript", "interactive", "app"],
+    "path": "/projects/js-apps/eloquent-js-exercises/index.html",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "title": "Currency Converter",
+    "category": "JS Apps",
+    "description": "Real-time currency converter with country flags, live exchange rate lookup, and offline fallback rates.",
+    "year": 2024,
+    "tags": ["javascript", "api", "app"],
+    "path": "/projects/js-apps/currency-converter/index.html",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "title": "Clash of Clans Unit Cards",
+    "category": "JS Apps",
+    "description": "Interactive troop card slider showcasing character stats, elixir cost, and artwork.",
+    "year": 2024,
+    "tags": ["javascript", "css", "cards"],
+    "path": "/projects/js-apps/clash-of-clans-cards/index.html",
+    "featured": true
+  },
+  {
+    "id": 8,
+    "title": "Dark / Light Mode Studio",
+    "category": "JS Apps",
+    "description": "Animated Sun/Moon theme switcher with accent color tokens, OS sync, and a live preview dashboard.",
+    "year": 2025,
+    "tags": ["javascript", "css", "interactive"],
+    "path": "/projects/js-apps/dark-light-toggle/index.html",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "title": "Calculator",
+    "category": "JS Apps",
+    "description": "Tactile dark-theme calculator with full keyboard input, expression history, and safe evaluation.",
+    "year": 2024,
+    "tags": ["javascript", "css", "app"],
+    "path": "/projects/js-apps/calculator/index.html",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "title": "Interactive Solar System",
+    "category": "UI Components",
+    "description": "All 8 planets, Earth's Moon, asteroid belt, speed controls, orbit/label toggles, and click-to-inspect planet stats.",
+    "year": 2025,
+    "tags": ["css", "animation", "interactive"],
+    "path": "/projects/ui-components/solar-system/index.html",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "title": "Auth UI Studio",
+    "category": "UI Components",
+    "description": "Unified Sign In & Sign Up authentication studio with four switchable themes, sliding overlays, and form validation.",
+    "year": 2025,
+    "tags": ["css", "javascript", "interactive"],
+    "path": "/projects/ui-components/auth-ui-studio/index.html",
+    "featured": true
+  },
+  {
+    "id": 12,
+    "title": "E-Commerce Storefront",
+    "category": "Landing Pages",
+    "description": "Multi-section retail homepage layout with search filtering, hero banner, product grid, and smooth back-to-top footer.",
+    "year": 2024,
+    "tags": ["css", "layout"],
+    "path": "/projects/landing-pages/amazon-clone/Amazon_clone.html",
+    "featured": true
+  },
+  {
+    "id": 13,
+    "title": "404 Error Page",
+    "category": "Landing Pages",
+    "description": "Custom 404 Not Found landing page with animated character illustration and interactive action trigger.",
+    "year": 2024,
+    "tags": ["css", "animation"],
+    "path": "/projects/landing-pages/404-page/index.html",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "title": "Classic CSS Page Layouts",
+    "category": "Layouts",
+    "description": "Multi-page collection of fixed, liquid, HTML5 semantic, gallery, and typographic CSS layout studies.",
+    "year": 2024,
+    "tags": ["css", "layout"],
+    "path": "/projects/layouts/duckett-layouts/index.html",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "title": "Color Palette Reference",
+    "category": "Layouts",
+    "description": "Curated UI color swatches and contrast palettes for games, dashboards, and portfolio sites.",
+    "year": 2024,
+    "tags": ["css", "layout"],
+    "path": "/projects/layouts/color-palette/index.html",
+    "featured": false
+  }
+]

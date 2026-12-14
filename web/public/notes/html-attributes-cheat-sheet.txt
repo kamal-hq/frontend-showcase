@@ -1,0 +1,100 @@
+HTML ATTRIBUTES REFERENCE
+
+1. Global Attributes:
+- accesskey: Specifies a shortcut key to activate/focus an element.
+- class: Specifies one or more class names for an element.
+- contenteditable: Specifies whether the content of an element is editable.
+- data-*: Used to store custom data private to the page or application.
+- dir: Specifies the text direction (ltr, rtl, or auto).
+- draggable: Specifies whether an element is draggable.
+- hidden: Hides the element from view.
+- id: Specifies a unique id for an element.
+- lang: Specifies the language of the element's content.
+- spellcheck: Specifies whether the element is subject to spell checking.
+- style: Contains CSS styles for the element.
+- tabindex: Specifies the tab order of an element.
+- title: Provides extra information about the element, usually displayed as a tooltip.
+- translate: Specifies whether the content of an element should be translated.
+
+2. Element-Specific Attributes:
+
+Anchor (<a>):
+- href: Specifies the URL of the linked document.
+- target: Specifies where to open the linked document.
+- download: Specifies that the target will be downloaded when clicked.
+- rel: Specifies the relationship between the current document and the linked document.
+- hreflang: Specifies the language of the linked document.
+- type: Specifies the MIME type of the linked document.
+
+Image (<img>):
+- src: Specifies the path to the image.
+- alt: Provides alternative text for the image.
+- width: Specifies the width of the image.
+- height: Specifies the height of the image.
+- usemap: Specifies an image map to use with the image.
+- loading: Specifies whether the image should be lazy-loaded.
+
+Form (<form>):
+- action: Specifies the URL to send the form data to.
+- method: Specifies the HTTP method to use (GET or POST).
+- enctype: Specifies the encoding type of the form data.
+- autocomplete: Specifies whether the form should have autocomplete on or off.
+- novalidate: Specifies that the form should not be validated when submitted.
+- target: Specifies where to display the response after submitting the form.
+
+Input (<input>):
+- type: Specifies the type of input element (text, password, email, etc.).
+- value: Specifies the value of the input element.
+- placeholder: Provides a hint for the expected input.
+- name: Specifies the name of the input element.
+- required: Specifies that the input field must be filled out before submitting.
+- readonly: Specifies that the input field is read-only.
+- disabled: Disables the input element.
+- maxlength: Specifies the maximum number of characters allowed in the input.
+- min, max: Specifies the minimum and maximum values for input types like number, date.
+- pattern: Specifies a regex pattern that the input's value must match.
+
+Button (<button>):
+- type: Specifies the button type (button, submit, reset).
+- disabled: Disables the button.
+- name: Specifies the name of the button.
+- value: Specifies the value of the button.
+
+Script (<script>):
+- src: Specifies the URL of an external script.
+- type: Specifies the type of script (usually text/javascript).
+- async: Specifies that the script should be executed asynchronously.
+- defer: Specifies that the script should be executed after the document has been parsed.
+- integrity: Specifies a base64-encoded cryptographic hash of the resource.
+- crossorigin: Specifies how the element handles cross-origin requests.
+
+Link (<link>):
+- href: Specifies the URL of the linked document.
+- rel: Specifies the relationship between the current document and the linked document (e.g., stylesheet).
+- type: Specifies the type of the linked document.
+- media: Specifies the media for which the linked resource is designed.
+
+Table (<table>, <tr>, <td>):
+- colspan: Specifies the number of columns a cell should span.
+- rowspan: Specifies the number of rows a cell should span.
+
+Iframe (<iframe>):
+- src: Specifies the URL of the document to embed.
+- width, height: Specifies the width and height of the iframe.
+- name: Specifies the name of the iframe.
+- sandbox: Enables an extra set of restrictions for the content in the iframe.
+- allow: Specifies a feature policy for the iframe.
+
+Audio/Video (<audio>, <video>):
+- src: Specifies the source file.
+- controls: Specifies that controls should be displayed.
+- autoplay: Specifies that the media should start playing automatically.
+- loop: Specifies that the media should loop.
+- muted: Specifies that the media should be muted by default.
+
+3. ARIA Attributes (Accessibility):
+- aria-label: Provides an accessible name for elements.
+- aria-hidden: Specifies whether an element is visible to accessibility tools.
+- role: Defines the role of an element in the context of web accessibility.
+
+These are the current HTML attributes relevant for modern web development, emphasizing those not replaced by CSS or JavaScript.

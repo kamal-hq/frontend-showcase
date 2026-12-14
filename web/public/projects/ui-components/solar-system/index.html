@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Solar System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cosmos">
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <header class="hud-top">
+      <div class="brand">
+        <span class="sun-dot"></span>
+        <div>
+          <strong>SOLAR SYSTEM</strong>
+          <small>8 Planets · Heliocentric Orrery</small>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button type="button" id="playPauseBtn" class="ctrl-btn primary">Pause</button>
+        <label class="speed-ctrl">
+          <span>Speed</span>
+          <input type="range" id="speedSlider" min="0.2" max="4" step="0.1" value="1" />
+          <strong id="speedLabel">1.0x</strong>
+        </label>
+        <button type="button" id="toggleOrbitsBtn" class="ctrl-btn active">Orbits</button>
+        <button type="button" id="toggleLabelsBtn" class="ctrl-btn active">Labels</button>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <div class="solar-stage" id="solarStage">
+        <div class="sun" id="sunNode" title="Sun — Click to inspect">
+          <div class="sun-core"></div>
+        </div>
+        <div class="asteroid-belt" id="asteroidBelt" aria-hidden="true"></div>
+      </div>
+
+      <aside class="inspector" id="inspectorCard" aria-live="polite">
+        <div class="inspector-head">
+          <span class="badge" id="insType">STAR</span>
+          <button type="button" id="closeInspector" aria-label="Close inspector">×</button>
+        </div>
+        <h2 id="insName">The Sun</h2>
+        <p id="insFact">G-type main-sequence star containing 99.86% of the Solar System's known mass.</p>
+        <dl class="stats-grid">
+          <div><dt>Distance</dt><dd id="insDist">0 AU</dd></div>
+          <div><dt>Orbit Period</dt><dd id="insPeriod">230M yr (Galactic)</dd></div>
+          <div><dt>Diameter</dt><dd id="insDiameter">1,392,700 km</dd></div>
+          <div><dt>Moons</dt><dd id="insMoons">8 Planets</dd></div>
+        </dl>
+      </aside>
+    </main>
+
+    <nav class="planet-dock" id="planetDock" aria-label="Select celestial body"></nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

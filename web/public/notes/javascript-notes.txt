@@ -1,0 +1,1806 @@
+JAVASCRIPT COMPLETE LECTURE NOTES
+
+             lecture-1: (Variables and Data types)
+
+What is a javaScript:
+JS is a programming language. we use it to give instructions to the computer.
+
+input (code)  =>   Computer   => Output
+
+i.e, alert("Muhammad Kamal");
+
+Our 1st Js Code:
+Console is used to log (print) a message to the console
+
+console.log("Muhammad kamal");
+
+VARIABLES is JS:
+Variables are containers for data
+i.e,
+
+age = 20
+20
+
+age + 1
+21
+
+name = "Muhammad Kamal"
+'Muhammad kamal'
+
+fullname = "Muhammad kamal";
+age = 20;
+price = 99.99;
+x = null;
+y = undefined;
+isfollow = false or true;
+console.log(fullname)
+'Muhammad Kamal'
+
+Variable Rules:
+1- Variables names are case sensitive; "a" & "A" is different.
+2- Only letters, digits, underscore, (_) and $ is allowed, (not even space).
+3- Only a letter. underscore (_) or $ should be 1st character.
+4- Reserved words cannot be variables names.
+
+let, const & var:
+Var : Variable can be re-declared & updated. A global scope variable. (not used today)
+let : Variable cannot be re-declared but can be updated. A block scope variable.
+const : Variable cannot be re-declared or updated. A block scope variable.
+
+i.e,
+let fullname = "Muhammad Kamal";
+console.log(fullname);
+
+Data Types in JS:
+Number, String, Boolean, Undefined, Null, Bigint, symbol
+
+Primitive(7)    Non-primitive(object)
+Object = Its a collection of data/values.
+
+const student = {
+    fullName : "Muhammad Kamal",
+    age : 20,
+    cgpa : 3.68,
+    isPass : ture,
+};
+
+Object.age or Object["age"]
+Student["age"] = age + 1;
+
+Let's Practice:
+Qs-1. Create a const object called "product" to store information shown is the picture.
+
+const product = {
+    title : "Ball Pen",
+    rating : 4,
+    offer : 5,
+    price : 270,
+    isdeal : true,
+};
+
+Let's Practice:
+Qs-2. Create a const object called "profile" to store information shown is the picture.
+
+const profile = {
+    username : "Muhammad Kamal",
+    follower : 569,
+    following : 4,
+    isFollow : false,
+    post : 195,
+    bio : "Hello World !",
+};
+
+===========================================================
+
+     lecture-2 (Operators and conditional statements)
+
+Comments in JS:
+Part of code which is not executed
+i.e,
+
+//This is a single line comment
+/*This is a multiple-line
+ comment.*/
+
+Opeators in JS:
+Used to perform some operations on data.
+
+Arithmetic Operators:  (+, -, *, /)
+1- Modules(%)
+2- Exponentiation(**)
+3- Increment(++) uniary operators
+4- Decrement(--)
+
+i.e,
+1+2 = 3
+a+b, 43-3 etc
+
+let a = 5;
+let b = 2;
+console.log("a =", a , "& b =", b);
+console.log("a + b =", a + b);
+console.log("a - b =", a - b);
+console.log("a * b =", a * b);
+console.log("a / b =", a / b);
+console.log("a % b =", a % b);
+console.log("a ** b =", a ** b);
+// uniary operators
+a++; //6    or ++a
+console.log("a =", a);
+a--; //4    or --a
+console.log("a =", a);
+console.log("++a =", ++a); //6
+console.log("a++ =", a++); //5
+console.log("--a =", --a); //4
+console.log("a-- =", a--); //5
+
+Assignments Operators: (=, +=, -=, *=, %=, **=)
+i.e,
+
+a+ = 1 // a = a + 1 //6;
+a+ = 4 // a = a + 4 //9;
+a- = 1 // a = a - 1 //4;
+a- = 4 // a = a - 4 //1;
+a* = 1 // a = a * 1 //5;
+a* = 4 // a = a * 4 //20;
+a/ = 1 // a = a / 1 //5;
+a/ = 4 // a = a / 4 //1.25;
+a% = 4 // a = a % 4 //1;
+a** = 4 // a = a ** 4 //625;
+
+Comparison Operators:
+            1- equal to ==,
+            2- equal to & type ===,
+            3- not equal to !=,
+            4- not equal to & type !==
+            5- greater than >
+            6- greater than equal to >=
+            7- less than <
+            8- less than equal to <=
+i.e,
+
+let a = 5;
+let b = 2;
+console.log("5 == 2", a == b); //false
+console.log("5 != 2", a != b); //true
+
+let a = 5;
+let a = "5";  number => string
+console.log("a == b", a == b); //true
+console.log("a === b", a === b); //false
+console.log("a !== b", a !== b); //true
+
+let a = 5;
+let a = 3;
+console.log("5 > 3", a > b); //true
+console.log("5 < 3", a < b); //false
+
+let a = 5;
+let a = 5;
+console.log("5 >= 3", a >= b); //true
+console.log("5 <= 3", a <= b); //true
+
+Logical Operators:
+            1- Logical AND &&
+            2- Logical OR ||
+            3- Logical NOT !
+i.e,
+1- Logical AND &&
+
+let a = 6;
+let a = 5;
+let cond1 = a > b; //true
+let cond2 = a === 6; //true
+console.log("cond1 && cond2 =", cond1 && cond2); //true
+
+let cond1 = a > b; //true
+let cond2 = a === 5; //false
+console.log("cond1 && cond2 =", cond1 && cond2); //false
+
+let cond1 = a < b; //false
+let cond2 = a === 6; //true
+console.log("cond1 && cond2 =", cond1 && cond2); //false
+
+console.log("cond1 && cond2 =", a < b && a === 6); //false
+
+2- Logical OR ||
+i.e,
+console.log("cond1 || cond2 =", a < b || a === 6); //true
+
+3- Logical NOT !
+i.e,
+console.log("!(6 < 5) =", !(a < b)); //true
+
+Conditinal Statement:
+To Implement some conditions in code.
+i.e,
+1- If Statement;
+
+let mode = "dark-mode";
+let color;
+if (mode === "dark-mode") {color = "black";}
+if (mode === "light-mode") {color = "white";}
+console.log(color);
+
+let age =25;
+if(age >= 18) {console.log("you can vote");}
+
+if(age < 18) {console.log("you cannot vote");}
+
+2- if-else Statement:
+i.e,
+let color;
+if(mode === "dark-mode") {color = "black";} else {color = "white";}
+
+let age = 25;
+if(age >= 18) {console.log("vote");} else {console.log("not vote");}
+
+let num = 10;
+if (num % 2 === 0) {console.log(num, "is even");} else {console.log(num, "is odd");}
+
+3- else-if Statement:
+i.e,
+if(age = 18) {console.log("junior");} else if (age > 60) {console.log("senior");} else {console.log("middle");}
+
+let mode = "dark";
+let color;
+if(mode === "dark") {color = ("black");} else if (mode === "blue") {color = ("blue");} else if (mode === "red") {color = ("red");} else {color = ("white");}
+console.log(color);
+
+Turnery operator: (a ? b : c)  (second or compact if-else operator)
+condition ? true output : false
+i.e,
+age > 18 ? "adult" : "not adult";
+
+let age = 25;
+let result = age >= 18 ? "adult" : "not adult";
+console.log(result);
+
+MDN Docs:
+switch statement
+(syntax => rules)
+
+[alert("Hello!"); one time popup]
+
+let name = promt("Hello!");
+console.log(name);
+
+Let's Practice:
+Qs-1. Get user to input a number using prompt ("Enter a number:"). Check if the number is a multiple of 5 or not.
+
+let num = prompt("enter a number");
+if (num % 5 === 0) {console.log(num,"is a multiple of 5");} else {console.log(num,"is a Not multiple of 5");}
+
+Let's Practice:
+Qs-2. Write a code which can give grades to a student according to their scores:
+90-100, A
+70-89, B
+60-69, C
+50-59, D
+0-49, F
+
+let score = 75;
+let grade;
+
+if(score >= 90 && score <= 100) {
+     grade = "A"} else if (score >= 70 && score <= 89) {
+     grade = "B"} else if (score >= 60 && score <= 69) {
+     grade = "C"} else if (score >= 50 && score <= 59) {
+     grade = "D"} else if (score >= 0 && score <= 49) {
+     grade = "F"}
+console.log("According to your scores, your grade was : ", grade)
+
+===========================================================
+
+             lecture-3 (Loops and Strings)
+
+Loops in JS:
+Loop are used to execute a piece of code again and again
+i.e,
+
+for (let i = 1;i <= 5; i++) {console.log("Muhammad kamal");}
+
+Types of Loops:
+1- for
+2- while
+3- do-while
+4- for-of
+5- for-in
+
+loop to calculate sum of 1 to 5
+let sum = 0;
+for (let i = 1; i <= 5; i++) {sum = sum  + i}
+console.log(""sum =", sum")
+
+Infinite loop:     [NEVER RUN IT, IT WILL CRASH YOUR SYSTEM]
+A loop that never ends.
+
+for (let i = 1; i >= 0; i++) {sum = sum  + i}
+
+2- while loop:
+while(condition){// do some work}
+i.e,
+
+let i = 1;
+while (i <= 1) {console.log("MUHAMMAD KAMAL"); i++;}
+
+3- do=while loop:
+do{// do some work} while (condition);
+i.e,
+
+let i = 20;
+do {console.log("MUHAMMAD KAMAL"); i++} while(i <= 10);
+
+4- for-of loop:  [used for strings and arrys]
+for (let val of strVar) {// do some work}
+i.e,
+
+let str = "MUHAMMAD KAMAL";
+let size = 0;
+for (let val of str) {console.log("i = ",i); size++}
+console.log("stringb size =", size);
+
+5- for-in loop: [used for objects]
+for (let key in objVar) {// do some work}
+i.e,
+
+let student = {
+    name: "MUHAMMAD KAMAL";
+    age : 20;
+    Cgpa : 3.68;
+    ispass : true;
+};
+
+for (let i in student) {
+    console.log("key =", i,"value =", student[key];
+}
+
+Let's Practice:
+Qs-1. Print all even numbers from 0 to 100.
+
+for (let num=0; num<=100; num++) {
+    if(num%2 === 0){
+    console.log("num =", num);
+    }
+}
+
+Let's Practice:
+Qs-2. Create a game where you start with any random game number. Ask the user to keep guessing the game number until the user enters correct value.
+
+let gameNum = 25;
+
+let userNum = prompt("Guess the game number : ");
+console.log(userNum);
+
+while(userNum != gameNum) {
+    userNum = prompt("You entered wrong number, Guess again : ");
+}
+console.log("congratulations, you entered the right number");
+
+Strings in JS:   immutable
+String is a sequence of characters used to represent text.
+
+CREATE STRING:
+let str = "MUHAMMAD KAMAL";
+
+STRING LENGTH:
+str.length
+
+STRING INDICES/INDEX:
+str[O],str[1],str[2]
+
+Template literals in JS:
+A way to have embedded expressions in string.
+`this is a template literal`
+
+String Interpolation:
+To create string by doing substitution of placeholders
+`string text $[expression]string text`
+
+i.e,
+let specialstring = `This is a template literal`;
+console.log(specialstring);
+
+Escape characters (\n, \t)
+
+String Methods/functions In JS:
+These are built-in functions to manipulate a string
+1- str.toUpperCase()
+2- str.toLowerCase()
+3- str.trim() //Removes White-Spaces
+
+i.e,
+let str = "Muhammad Kamal";
+str = str.toUpperCase();
+console.log(str);  //MUHAMMAD KAMAL
+
+let str = "Muhammad Kamal";
+str = str.toLowerCase();
+console.log(str);  //muhammad kamal
+
+let str = "   Muhammad Kamal   ";
+str = str.trim();
+console.log(str);  //muhammad kamal
+
+4- str.slice(start,end?) // returns part of string
+5- str.concat(str2) // joins str2 with str1
+6- str.replace(searchVal,newVal)
+7- str.charAt(idx)
+
+i.e,
+let str = "hello";
+console.log(str.slice(0,3))
+
+let str1 = "Muhammad";
+let str2 = "Kamal";
+let res = str1.concat(str2);
+let res = str1 +str2
+console.log(res);
+
+let str = "hello";
+console.log(str.replace("h","y"));
+
+let str = "I love JavaScript";
+console.log(str.charAt(3)); //l
+
+Let's Practice:
+Qs-1. Prompt the user to enter their full name. Generate a user name for them based on the input. Start username with @, followed by their full name and ending with the fullname length.
+eg: user name: "muhammadkamal",username should be "@muhammadkamal13"
+
+let fullName = prompt("enter your full name without spaces");
+let userName = "@" + fullName + fullName.length;
+console.log(userName);
+
+===========================================================
+
+                   lecture-4 (Arrays)
+
+Array in JS:    mutable
+Collection of items
+i.e,
+
+let heroes = ["ironman","hulk","thor","batman"];
+let marks = [96,75,48,83,66];
+let info = ["kamal",86,"Lahore"]; NOT PREFFERED
+
+console.log(marks);
+console.log(marks.length);
+
+Array Indices/index:
+arr[0], arr[1], arr[2],
+
+Looping over an Array:
+Print all elements of an array
+i.e,
+for (let i = 0; i < array.length; i++)
+console.log(heroes[i]);
+
+for (let hero of heroes) {
+    console.log(hero);
+}
+
+[loops = iterables (string, object, array)]
+
+Qs. For a given array with marks of student => [85,97,44,37,76,60]
+Find the average marks of the entire class.
+
+let marks = [85,97,44,37,76,60];
+let sum = 0;
+for (let value of marks) {
+    sum += value;
+}
+console.log(sum);
+let avg = sum / marks.length;
+console.log(`avg marks of the class = ${avg}`);
+
+Qs. For a given array with prices of 5 items => [250, 645, 300, 900, 50]
+All items have an offer of 10% OFF on them. Change the array to store final price after applying offer.
+
+let items = [250, 645, 300, 900, 50];
+let i = 0;
+for (let val of items) {
+    console.log(`value at index ${i}`);
+    let offer = val / 10;
+    items[i] = items[i] - offer;
+    console.log(`value after offer = ${items[i]}`);
+    i++;
+}
+
+for (let i = 0; i < items.length; i++) {
+    let offer = items[i] / 10;
+    items[i] -= offer;
+}
+console.log(items);
+
+Array Methods:
+1- push() : add to end
+2- pop() : delete from end & return
+3- toString() : converts array to string
+
+i.e,
+let foodItems = ["Apple","Banana","Orange","Peach","Potato"];
+foodItems.push("Chips","Tomato");
+console.log(foodItems);
+
+let deletedItem = foodItems.push();
+console.log("deleted", deletedItem);
+
+console.log(foodItems.toString());
+
+4- concat() : joins multiple arrays and returns a new array
+5- unshift() : works like push but add on start
+6- shift() : works like pop but delete and return from start
+
+i.e,
+let marvelHeroes = ["thor","spiderman","ironman"];
+let dcHeroes = ["superman","batman"];
+let heroes = marvelHeroes.concat(dcHeroes);
+console.log(heroes);
+
+marvelHeroes.unshift("antman");
+
+let val = marvelHeroes.shift();
+console.log("deleted", val);
+
+7- slice() : returns a piece of array         [slice(startidx,endidx);]
+8- splice() : change orignal array (add, remove, replace)      [splice(startidx, delCount, newEl1,..);]
+
+i.e,
+let marvelHeroes = ["thor","spiderman","ironman","antman","doctorstrange"];
+console.log(marvelHeroes);
+console.log(marvelHeroes.slice(1, 3));  // will returns 2 items
+
+let arr = [1, 2, 3, 4, 5, 6, 7];
+console.log(marvelHeroes.splice(2, 0, 101,102)); // 1, 2, 101, 102, 3, 4, 5, 6, 7
+
+Let's Practice:
+Qs. Create an array to store companies => "Bloomberg","Microsoft","Uber","Google","IBM","Netflix"
+
+a. Remove the fisrt company from the array
+b. Remove Uber & Add Ola in its Place
+c. Add Amazon at the end
+
+let companies = ["Bloomberg","Microsoft","Uber","Google","IBM","Netflix"];
+console.log(companies.shift());
+console.log(companies.splice(2, 1, "Ola"));
+console.log(companies.push("Amazon"));
+
+===========================================================
+
+             lecture-5 (Functions & Methods)
+
+Functions in JS:      saves from redundancy
+Block of code that performs a specific task, can be invoked whenever needed
+
+1. Function Defination:
+i.e,
+function functionName() {
+    // do some work
+}
+
+function functionName(param1,param2,...) {
+    // do some work
+}
+
+2. Function call/Invoke:
+i.e,
+functionName();
+
+i.e,
+function myFunction() {
+    console.log("Welcome to Apna College");
+    console.log("We are learning JS");
+}
+
+myFunction();
+
+i.e,
+function sum(x, y) {
+    console.log(x+y);
+}
+
+i.e,
+function sum(x, y) {
+    s = x + y;
+    return s;
+}
+
+let val = sum(3,4);
+console.log(val);
+
+Arrow Functions:    =>
+Compact way of writing of a code
+i.e,
+
+const functionName = (param1, param2, .....) {
+    //do some work
+}
+
+const sum = (a,b) => {
+    return a + b
+}
+
+function sum (a,b) {
+    return a+b
+}
+
+// Modeern Js:
+const arrowSum = (a,b) => {
+   console.log(a + b);
+}
+
+function mul (a,b) {
+    return a+b
+}
+
+//Modern JS:
+const arrowMul = (a,b) => {
+    console.log(a*b); or return a*b;
+}
+
+Let's Practice:
+Qs 1. Create a function using the "function" keyword that takes a String as an argument & returns the number of a vowels in the string.
+
+Qs 2. Create a arrow function to perform the same task.
+
+function countVowels (str) {
+    let count = 0;
+    for(const char of string) {
+        console.log(char);
+        if(char === "a" || char === "e" || char === "i" || char === "o" || char === "u"){
+            count++;
+        }
+    }
+    return count;
+}
+
+const countVow = (str) => {
+    let count = 0;
+    for(const char of string) {
+        console.log(char);
+        if(char === "a" || char === "e" || char === "i" || char === "o" || char === "u"){
+            count++;
+        }
+    }
+    return count;
+}
+
+For-Each Loop in Arrays:   (Methods)  (Higher order function/Method)
+arr.forEach(callBackFunction)
+CallBackFunction : Here, its a function to execute for each element in the array
+*A callback is a function passed as an argument to another functiion.*
+i.e,
+
+arr.forEach (val) {
+    console,log(val);
+}
+
+let arr = [1,2,3,4,5];
+
+arr.forEach (function printVal(val) {
+    console.log(val);
+});  or
+
+arr.forEach ((val, i, arr) => {
+    console.log(val, i , arr);
+});
+
+Let's Practice:
+Qs. For a given number, print the square of each value using forEach loop.
+
+let nums = [1,2,3,4,5];
+
+nums.forEach((num) {
+    console.log(num * num);  or // num++2
+});  or
+
+let calcSquare = (num) {
+    console.log(num * num);  or // num++2
+};
+nums.forEach(calcSquare);
+
+Some More Array Methods:
+1- Map
+Cretes a new array with  the result of some operatins. The value its callback returns are used to form a new array
+i.e,
+
+arr.map(callbackFnx(value,index,array))
+let newArr = arr.map((val) => {
+    return val*2;
+});
+
+let nums = [1,2,3,4,5];
+nums.map((val) => {
+    console.log(val);
+});  or
+let newArr = nums.map((val) => {
+    return val or val*val or val*2;
+});
+console.log(newArr);
+
+2- Filter:
+Creates a new array of element that gives true for a condition/filter.
+Eg: All even elements
+i.e,
+let newArr = arr.filter ((val) => {
+    return val%2 === 0;
+});
+
+let arr = [1,2,3,4,5,6,7];
+let evanArr = arr.filter((val) => {
+    return val%2 === 0;   or // return val%2 !== 0; for odd nums
+});
+
+3- Reduce:
+Performs some operations & reduce the array to a single value. It returns that single value.
+i.e,
+const array1 = [1,2,3,4];
+
+// 0 + 1 + 2 + 3 + 4
+const initial value = 0;
+const sumWithInitial = array1.reduce {
+    (accumulator, currentValue) => accumulator + currentValue, initialValue,
+};
+console.log(sumWithInitial);
+// Expected output : 10
+
+OR:
+
+const array1 = [1,2,3,4];
+const output = array1.reduce ((res, curr) =>  {
+    return res + curr;
+});
+console.log(output); // 10
+
+OR:
+
+const array1 = [5,6,,2,1,3];     // to find the largest num in array
+const output = array1.reduce ((prev, curr) =>  {
+    return prev > curr ? prev : curr;
+});
+console.log(output); // 10
+
+Let's Practice:
+Qs. We are given array of marks of students. Filter out the marks of students that score 90.
+
+Qs. Take a number n as input from user. Create an array of number from 1 to n.
+Use the reduce method to calculate sum of all numbers in the array.
+Use the reduce method to calculate product of all numbers in the array.
+
+let marks = [97, 64, 32, 49, 99, 86];
+let toppers = marks.filter((val) => {
+    return val > 90;
+});
+console.log(toppers);
+
+let n = prompt("Enter a number : ");
+let arr = [];
+for(let i=1; i<=n; i++) {
+   arr[i-1] = i;
+}
+console.log(arr);
+
+let sum = arr.reduce((res, curr) => {
+    return res + curr;
+});
+console.log("sum = ",sum);
+
+let factorial = arr.reduce((res, curr) => {
+    return res * curr;
+});
+console.log("factorial = ",factorial);
+
+===========================================================
+
+       lecture-6 (DOM -Document Object Model) Part-1
+
+Window Object:
+The window object represents an open window in a breser. it is browser's object (not JavaScript's) & is automaticaly created by the browser.
+Its a global object with lots of properties & methods.
+
+What is DOM?
+When a web page is loaded, the browser creates a Document Object Model (DOM) of the page
+
+Window = document = HTML = Head/Body = etc   // all are NODES (text/comment/nodes)
+
+DOM Manupulation:
+1- Select with ID
+document.getElementById("myId")
+2- Selecting with class
+document.getElementsByClassName("myClass")
+3- Selecting with tag
+document.getElementByTagName("p")
+4- Query Selector   (Advance and most used)
+document.querySelector("myId / myClass / tag")         //returns first element
+document.querySelectorAll("myId / myClass / tag")     //returns a NodeList
+
+Properties:
+tagName     : returns tag for element nodes
+innerText   : returns the text content of the element and all its children
+innerHTML   : returns the plain text or HTML conteents in the element
+textContent : returns textual content even for hidden elements
+
+Let's Practice:
+Qs. Create a H2 heading with text - "Hello JavaScript". Append "from Apna College students" to this text using JS.
+
+Qs. Create 3 divs with common class name - "box". Access them & add some unique text to each of them.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB Development with Muhammad Kamal</title>
+    <link rel="stylesheet" href="styles.css" >
+    <style>
+    .box {
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: aquamarine;
+}
+    </style>
+</head>
+<body>
+    <h2>Hello JavaScript</h2>
+    <div class="box">first div</div>
+    <div class="box">second div</div>
+    <div class="box">third div</div>
+    <script src="script.js" >
+    let h2 = document.querySelector("h2");
+    console.dir(h2.innerText);
+    h2.innerText = h2.innerText + "from Muhammad Kamal";  //concatonate
+    let divs = document.querySelectorAll(".box");
+    console.log(divs);
+
+    let idx = 1;
+    for (const div of divs) {
+        div.innerText = `new unique value $(idx)`;
+        idx++;
+    // or
+
+    /*divs[0].innerText = "NEW UNIQUE VALUE 1";
+    divs[1].innerText = "NEW UNIQUE VALUE 2";
+    divs[2].innerText = "NEW UNIQUE VALUE 3";*/
+    }
+    </script>
+</body>
+</html>
+
+===========================================================
+
+        lecture-7 (DOM -Document Object Model) Part-2
+
+DOM Manupulation:
+Attributes:
+getAttribute(attr) :  //to get the attribute value
+setAttribute(attr, value) :  //to set the attribute value
+
+Style:
+node.style
+
+Insert Elements:       (apppendChild/removeChild)
+let el = document.createElement("div");
+1- node.append(el)   :  //adds at the end of node (inside)
+2- node.prepend(el) :  //adds at the start of node (inside)
+3- node.before(el) :  //adds before the node (outside)
+4- node.after(el) :  //adds after the node (outside)
+
+Delete Element:
+node.remove() :   //removes the node
+
+Let's Practice:
+Qs. Create a new button element. Give it a text "Click me", background color of red & text color of white.
+
+Insert the button as the first element inside the body tag.
+
+Qs. Create a <p> tag in HTML, give it a class & some styling.
+Now create a new class in CSS and try to append this class to the <p> element.
+Did you notice, how you overwrite the class name when you add a new one?
+Solve this problem using classList.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB Development with Muhammad Kamal</title>
+    <link rel="stylesheet" href="styles.css" >
+    <style>
+    .content {
+         color: red;
+    };
+
+    .newClass {
+         background-color: green;
+    };
+    </style>
+</head>
+<body>
+    <p class="content">This is a new Paragraph</p>
+    <script src="script.js" >
+    let newButton = document.createElement("button");
+    newButton.innerText = "Click me!";
+    newButton.style.color = "white";
+    newButton.style.backgroundColor = "red";
+    document.querySelector("body").prepend(newButton);
+
+    let para = document.querySelector("p");
+    para.getAttribute("class");
+    para.classList.add("newClass");
+    </script>
+</body>
+</html>
+
+===========================================================
+
+                  lecture-8 (Events)
+
+Events in JS:
+The change on the state of an object is known as Events
+Events are fired to notify code of "interesting changes" that may affect code Execution
+
+1- Mouse events (click, double click etc)
+2- Keyboard events (keypress, keyup, keydown)
+3- Form events (submmit etc..)
+4- Print events & many more
+
+node.event = () => {
+    //handle here
+}
+
+Event Object:
+It is a special object that has details about the event.
+All event handlers have access to the Event Object's properties and methods.
+
+node.event = (e) => {
+    //handle here
+}
+
+e.target, e.type, e.clientX, e.clientY
+
+i.e,
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB Development with Muhammad Kamal</title>
+    <link rel="stylesheet" href="styles.css" >
+<style>
+    div {
+        height: 100px;
+        width: 100px;
+        background-color: aquamarine;
+        color: white;
+        border: 1px solid black;
+    }
+</style>
+</head>
+<body>
+    <button id="btn1">Click me !</button>
+    <button ondblclick="console.log('Button was clicked');alert('Hello')">Click me 2 times !</button>
+    <div>This is a box</div>
+    <script src="script.js">
+let btn1 = document.querySelector("#btn1");
+
+    btn1.onclick = (evt) => {
+    console.log("btn1 was clicked");
+    let a = 25;
+    a++;
+    console.log(a);
+    console.log(evt);
+    console.log(evt.type);
+    console.log(evt.target);
+    console.log(evt.clientX, evt.clientY);
+}
+
+let div = document.querySelector("div");
+
+div.onmouseover = (evt) => {
+    console.log("We are inside the div");
+    console.log(evt);
+    console.log(evt.type);
+    console.log(evt.target);
+    console.log(evt.clientX, evt.clientY);
+}
+    </script>
+</body>
+</html>
+
+Events Listners:
+node.addEventListner(event, callback);
+node.removeEventListner(event, callback);
+*Note: the callback reference should be same to remove
+
+i.e,
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB Development with Muhammad Kamal</title>
+    <link rel="stylesheet" href="styles.css" >
+</head>
+<body>
+    <button id="btn1">Click me !</button>
+    <script src="script.js" >
+let btn1 = document.querySelector("#btn1");
+
+btn1.addEventListener("click", () => {
+    console.log("Button 1 was clicked - handler 1")
+});
+
+btn1.addEventListener("click", () => {
+    console.log("Button 1 was clicked - handler 2")
+});
+
+const handler3 = () => {
+    console.log("Button 1 was clicked - handler 3")
+}
+
+btn1.addEventListener("click", handler3);
+
+btn1.addEventListener("click", () => {
+    console.log("Button 1 was clicked - handler 4")
+});
+
+btn1.removeEventListener("click", handler3);
+    </script>
+</body>
+</html>
+
+Let's Practice:
+Qs. Create a toggle button that changes the screen to dark-mode when clicked & light-mode when clicked again.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB Development with Muhammad Kamal</title>
+    <link rel="stylesheet" href="styles.css" >
+    <style>
+.dark {
+    background-color:black ;
+    color: white;
+}
+
+.light {
+    background-color: white;
+    color: black;
+}
+    </style>
+</head>
+<body>
+    <button id="mode">Change mode</button>
+    <p>Welcome to my Webdite.</p>
+    <script src="script.js" >
+let modebtn = document.querySelector("#mode");
+let body = document.querySelector("body");
+let currMode = "light";
+
+modebtn.addEventListener("click", () => {
+    if (currMode === "light") {
+        currMode = "dark";
+        body.classList.add("dark");  //document.querySelector("body").style.backgroundColor = "black";
+        body.classList.remove("light");
+    } else {
+        currMode = "light";
+        body.classList.add("light");  //document.querySelector("body").style.backgroundColor = "white";
+        body.classList.remove("dark");
+    }
+
+    console.log(currMode);
+});
+    </script>
+</body>
+</html>
+
+===========================================================
+
+                  lecture-9 (Tic-Tac-Toe)
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css" >
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #548687;
+    text-align: center;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 8vmin;
+    color: #b0413e;
+    background-color: #ffffc7;
+}
+
+reset-btn {:
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+}
+
+new-btn {:
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+}
+
+.msg {
+    color: #ffffc7;
+    font-size: 5vmin;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide {
+    display: none;
+}
+    </style>
+</head>
+<body>
+    <div class="msg-container hide">
+        <p id="msg">Winner</p>
+        <button id="new-btn">New Game</button>
+    </div>
+    <main>
+        <h1>Tic-Tac-Toe</h1>
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset-btn">Reset Game</button>
+    </main>
+    <script src="app.js" >
+let boxes = document.querySelectorAll(".box");
+let resetBtn = document.querySelector("#reset-btn");
+let newGameBtn = document.querySelector("#new-btn");
+let msgContainer = document.querySelector(".msg-container");
+let msg = document.querySelector("#msg");
+
+let turnO = true; //playerX,playerO
+const winPatterns = [
+    [0 ,1, 2],
+    [0, 3, 6],
+    [0, 4, 8],
+    [1, 4, 7],
+    [2, 5, 8],
+    [2, 4, 6],
+    [3, 4, 5],
+    [6, 7, 8]
+];  //2D array
+
+const resetGame = () => {
+    turnO = true;
+    enableBoxes();
+    msgContainer.classList.add("hide");
+
+}
+
+boxes.forEach((box) => {
+    box.addEventListener("click", () => {
+        if(turnO) {
+            box.innerText = "O";
+            turnO = false;
+        } else {
+            box.innerText = "X";
+            turnO = true;
+        }
+        box.disabled = true;
+        checkWinner();
+    });
+});
+
+const disableBoxes = () => {
+    for (let box of boxes) {
+        box.disabled = true;
+    }
+}
+
+const enableBoxes = () => {
+    for (let box of boxes) {
+        box.disabled = false;
+        box.innerText = "";
+    }
+}
+
+const showWinner = (winner) => {
+    msg.innerText = `Congratulatins, Winner is ${winner}`;
+    msgContainer.classList.remove("hide");
+    disableBoxes();
+}
+
+const checkWinner = () => {
+    for(let pattern of winPatterns) {
+        let pos1Val = boxes[pattern[0]].innerText;
+        let pos2Val = boxes[pattern[1]].innerText;
+        let pos3Val = boxes[pattern[2]].innerText;
+
+        if (pos1Val != "" && pos2Val != "" && pos3Val != "") {
+            if (pos1Val === pos2Val && pos2Val === pos3Val) {
+                console.log("Winner", pos1Val);
+                showWinner(pos1Val);
+            }
+        }
+    }
+}
+
+newGameBtn.addEventListener("click", resetGame);
+resetBtn.addEventListener("click", resetGame);
+    </script>
+</body>
+</html>
+
+Self Practice:
+Implement the Logic for "Draw" condition.
+You have to Track when the Game has no Winner.
+In this case, print a differnt message in the msg <p>.
+
+Hint-Use a new variable count, Which count button clicks.
+When the count reaches 9 but Game has no winner, that means the Game was a Draw.
+
+
+===========================================================
+
+              lecture-10 (Stone-Paper-Scissors)
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    cursor: pointer;
+    background-color: #081b31;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin: 3rem;
+    gap: 5rem;
+}
+
+user-score, #comp-score {:
+    font-size: 4rem;
+}
+
+.msg-container {
+    margin-top: 5rem;
+}
+
+msg {:
+    background-color: #081b31;
+    color: white;
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+    </style>
+  </head>
+  <body>
+    <h1>Rock Paper Scissors</h1>
+    <div class="choices">
+      <div class="choice" id="rock">
+        <img src="../../Pictures/rock.png" />
+      </div>
+      <div class="choice" id="paper">
+        <img src="../../Pictures/paper.png" />
+      </div>
+      <div class="choice" id="scissors">
+        <img src="../../Pictures/scissors.png" />
+      </div>
+    </div>
+
+    <div class="score-board">
+      <div class="score">
+        <p id="user-score">0</p>
+        <p>You</p>
+      </div>
+      <div class="score">
+        <p id="comp-score">0</p>
+        <p>Comp</p>
+      </div>
+    </div>
+
+    <div class="msg-container">
+      <p id="msg">Play your move</p>
+    </div>
+    <script src="app.js">
+let userScore = 0;
+let compScore = 0;
+
+const choices = document.querySelectorAll(".choice");
+const msg = document.querySelector("#msg");
+const userScorePara = document.querySelector("#user-score");
+const compScorePara = document.querySelector("#comp-score");
+
+const genCompChoice = () => {
+    const options = ["rock","Paper","scissors"];
+    const ranIdx = Math.floor(Math.random()*3);
+    return options[ranIdx];
+}
+
+const drawGame = () => {
+    msg.innerText = "Game was Draw. Play Again!";
+    msg.style.backgroundColor = "#081b31";
+}
+
+const showWinner = (userWin, userChoice, compChoice) => {
+    if(userWin) {
+        userScore++;
+        userScorePara.innerText = userScore;
+        msg.innerText = `You Win ! ${userChoice} beats ${compChoice}`;
+        msg.style.backgroundColor = "green";
+    } else {
+        compScore++;
+        compScorePara.innerText = compScore;
+        msg.innerText = `You Lose ! ${compChoice} beats your ${userChoice}`;
+        msg.style.backgroundColor = "red";
+    }
+}
+
+const playGame = (userChoice) => {
+    const compChoice = genCompChoice();
+
+    if(userChoice == compChoice) {
+        drawGame();
+    } else {
+        let userWin = true;
+        if(userChoice === "rock") {
+            compChoice === "paper" ? false : true;
+        } else if(userChoice === "paper"){
+            compChoice === "scissors" ? false : true;
+        } else {
+            userWin = compChoice === "rock" ? false : true;
+        }
+        showWinner(userWin, userChoice, compChoice);
+    }
+}
+
+choices.forEach((choice) => {
+    choice.addEventListener("click", () => {
+        const userChoice = choice.getAttribute("id");
+        playGame(userChoice);
+    });
+});
+    </script>
+  </body>
+</html>
+
+===========================================================
+
+              lecture-11 (Classes & Objects)
+
+Prototypes In JS:
+A JavaScript object is an entity having state and behaviour (properties and methods)
+JS objects have a special property called prototype.
+We can set prototype using __proto__
+
+*If object & prototype have same method.
+Object's method will be used.
+
+(this.marks => for student.marks)
+
+Classes in JS:
+Class is a progam-code templete for creating objects.
+Those objects will have some state (variable) & some behaviour (function) inside it.
+	Constructer()method is:
+	1- Automatically invoked by new
+	2- initializes object
+
+		class MyClass {
+		    construtor(){...}
+		    myMethod(){...}
+		}
+
+		let myObj = new MyClass();
+
+i.e,
+		class ToyotaCar {
+			constructor(brand, milage) {
+			console.log("Creating New Object");
+			this.brand = brand;
+			this.milage = milage;
+			}
+			start() {
+			console.log("Start");
+			}
+
+			stop() {
+			console.log("Stop");
+			}
+		}
+
+		let fortuner = new ToyotaCar("fortuner", 10);
+		console.log(fortuner);
+		let lexus = new ToyotaCar("lexus", 12);
+		console.log(lexus);
+
+Inheritance in JS:
+Inheritance is passing down properties & methods from parent class to child class.
+
+		class Parent {
+
+		}
+
+		class Child extends Parent {
+
+		}
+
+*If Child & Parent have same method, Child's method will be used. [Method Overriding]
+
+Super Keywords:
+The super Keyword is used to call the constructor of its parent class to access the parent's properties and methods.
+
+	super(args) //calls Parent's constructor
+	super.parentMethod(args)
+
+Let's Practice:
+Qs. You are creting a website for  your college. Create a class User with 2 properties, name & email. It also has a method called viewData() that allows to view website data.
+
+Qs. Create a new class called Admin which inherits from User. Add a new method called editData to Admin that allows it to edit website data.
+
+	let Data = "Secret information";
+
+	class User {
+	    constructor(name, email) {
+ 	       this.name = name;
+ 	       this.email = email;
+	    }
+
+	    viewData () {
+	        console.log("data =", Data);
+	    }
+	}
+
+	class Admin extends User {
+	    constuctor(name, email) {
+	        super(name, email);
+	    }
+
+	    editData() {
+	        Data = "Some new value";
+	    }
+	}
+
+	let student1 = new User("ahmad", "abc@gmail.com");
+	let student2 = new User("anwar", "xyz@gmail.com");
+
+	let teacher1 = new User("Dean", "dean@gmail.com");
+
+	let admin1 = new Admin("Admin", "admin@gmail.com");
+
+Error Handling:   (extra concept)
+try-catch
+
+	try {
+	    ...normal code
+	    } catch (err) {//err is error object
+	    ...handling error
+	    }
+
+===========================================================
+
+      lecture-12 (Callbacks, Promises & Async Awaits)
+
+What this chapter is about?
+async await >> promise chains >> callback hell
+
+Sync in JS:
+Synchronouns: means the code runs in a particular sequence of instuctions given in the program.
+Each instruction waits for the previous instruction to complete its execution.
+
+Asynchronous: due to synchoronus programing sometimes imp instuctions get blocked due to some previous instuctions, which causes a delay in the UI.
+Asynchoronus code execution allows to execute next instructions immediately and doesn't block the flow.
+i.e,
+
+console.log("one");
+console.log("two");
+
+setTimeout(() => {
+    console.log("hello");
+}, 4000); //timeout : 4sec = 4000ms
+
+console.log("three");
+console.log("four");
+
+Callbacks:
+A callback is a function passed as an argument to another function.
+i.e,
+
+const hello = () => {
+    console.log("hello");
+}
+setTimeout(hello, 3000);
+
+Callback Hell: Nested callbacks stacked below one another forming a pyramid structure.
+(Pyramid of Doom)
+This style of programing becomes difficult to understand & manage.
+
+Promises:
+It is for "eventual" completion of task. It is an object in JS.
+It is a solution to callback hell.
+
+let promise = new Promise((resolve,reject) => {....})  //function with 2 handlers
+
+*resolve & reject are callback provided by JS
+i.e,
+
+let promise = new Promise((resolve, reject) => {
+    console.log("I am a Promise");
+    resolve("Sucess");   //reject("Some error occured");
+});
+
+States =>
+A JavaScript Promise object can be:
+	1-Pending : the result is undefined
+	2-Fulfilled : the result is value (fullfiled)	resolve(result)
+	3-Rejected : the result is an error object	reject(error)
+
+*Promise has state (pending, fullfiled) & some result (result for resolve &  error for reject).
+i.e,
+
+function getData(dataId, getNextData) {
+	return new Promise((resolve, reject) => {
+		setTimeout(() => {
+			console.log("data", dataId);
+			resolve("Sucess");
+			if (getNextData) {
+				getNextData();
+			}
+		}, 5000);
+	});
+}
+
+.then() & .catch()
+1- promise.then((res) => {...})
+2- promise.catch((err) => {...})
+i.e,
+
+const getPromise = () => {
+	return new Promise((resolve, reject) => {
+		console.log("I am a promise");
+		resolve("Sucess");
+	});
+};
+
+let promise = getPromise();
+promise.then((res) => {
+	console.log("promise fulfilled", res);
+});
+
+promise.catch((err) => {
+	console.log("rejected", err);
+});
+
+Promise Chains:
+i.e,
+
+function asyncFunc1() {
+	return new Promise((resolve, reject) => {
+		setTimeout(() => {
+			console.log("data1");
+			resolve("Sucess");
+		}, 4000);
+	});
+}
+
+function asyncFunc2() {
+	return new Promise((resolve, reject) => {
+		setTimeout(() => {
+			console.log("data2");
+			resolve("Sucess");
+		}, 4000);
+	});
+}
+
+console.log("fetching data1.....");
+
+let p1 = asyncFunc1();
+p1.then((res) => {
+	console.log(res);
+	console.log("fetching data2....");
+	let p2 = asyncFunc2();
+	p2.then((res) => {});
+});
+
+OR
+
+asyncFunc1().then((res) => {
+	console.log("fetching data2.....");
+	asyncFunc2().then((res) => {});
+});
+
+// Promise Chains
+i.e,
+getData(1)
+.then((res) => {
+	return getData(2);
+})
+.then((res) => {
+	return getData(3);
+})
+.then((res) => {
+	console.log(res);
+})
+
+Async-Await
+async function always returns a promise.
+
+async function myFunc() {...}
+awaits pauses the execution of its surrounding async function until the promise is settled.
+i.e,
+
+function api() {
+	return new Promise((resolve, reject) => {
+		setTimeout(() => {
+			console.log("Weather Data");
+			resolve(200);
+		}, 2000);
+	});
+}
+
+async function getWeatherData() {
+	await api; //1st
+	await api; //2nd
+}
+
+IIFE: Immediate Invoked Function Expression
+IIFE is a function that is called immidiately as soon as it is defined.
+1-
+(function () {
+	//...
+})();
+
+2-
+(() => {
+	//...
+})();
+
+3-
+(async () => {
+	//...
+})();
+
+
+===========================================================
+
+                 lecture-13 (API Calls)
+
+Fetch API:
+THe fetch API provides an interface for fetching (sending/reciving) resources.
+It uses Request and Response objects.
+The fetch() method is used to fetch a resource(data).
+
+let promise = fetch(url.[options])
+i.e,
+
+const URL = "https://cat-fact.herokuapp.com/facts";
+const factPara = document.querySelector("#fact");
+const btn = document.querySelector("#btn");
+
+btn.addEventListner("click", getFacts);
+
+const getFacts = async () => {
+	console.log("getting data......");
+	let response = await fetch(URL);
+	console.log(response); //JSON format
+	let data = await response.json();
+	console.log(data);
+	factPara.innerText = data[0].text;
+};
+
+Underatanding Terms:
+AJAX : is Asynchronous JS & XML
+JSON : is JavaScript Object Notation
+json() method : returns a second promise that resolves with the result of parsing the response body text as JSON.(Input is JSON, output is JS object)
+
+Request & Response:       POST //H.W
+HTTP Verbs  //Hyper Text Transfer Protocol  (Get, Post, Head, Put, Delete, Connect, Patch, Trace, Options, etc)
+Response Status Code
+
+*HTTP response headers also contain datails about the responses, such as content type, HTTP status code etc.
+
+	      Project = Currency Converter:

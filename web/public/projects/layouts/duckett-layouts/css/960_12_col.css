@@ -1,0 +1,17 @@
+/* 960 Grid System - 12 Columns */
+.container_12 { margin-left: auto; margin-right: auto; width: 960px; }
+.grid_3, .grid_5, .grid_6, .grid_7, .grid_12 {
+  display: inline;
+  float: left;
+  position: relative;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.container_12 .grid_3 { width: 220px; }
+.container_12 .grid_5 { width: 380px; }
+.container_12 .grid_6 { width: 460px; }
+.container_12 .grid_7 { width: 540px; }
+.container_12 .grid_12 { width: 940px; }
+.container_12 .push_6 { left: 480px; }
+.container_12 .push_9 { left: 720px; }
+.clearfix::after { content: ""; display: table; clear: both; }

@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: radial-gradient(circle at 30% 20%, #151c2c, #080a0f 75%);
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.calculator {
+  width: min(320px, 100%);
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #101520;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.display-wrap {
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #080b12;
+}
+
+.history {
+  min-height: 18px;
+  text-align: right;
+  font-size: 12px;
+  color: #64748b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#display {
+  width: 100%;
+  margin-top: 4px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #f8fafc;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 52px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background: #182032;
+  color: #e2e8f0;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.18s ease;
+}
+
+button:hover {
+  background: #222d44;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button.fn {
+  background: #20293d;
+  color: #93c5fd;
+}
+
+button.op {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #111827;
+  font-weight: 700;
+}
+
+button.op:hover {
+  background: #fbbf24;
+}
+
+button.eq {
+  background: #38bdf8;
+  border-color: #38bdf8;
+  color: #08121e;
+  font-weight: 800;
+}
+
+button.eq:hover {
+  background: #7dd3fc;
+}
+
+button.span-two {
+  grid-column: span 2;
+}
+
+.hint {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 11px;
+  color: #64748b;
+}

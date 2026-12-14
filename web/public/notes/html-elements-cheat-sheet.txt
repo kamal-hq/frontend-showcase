@@ -1,0 +1,123 @@
+HTML ELEMENTS REFERENCE
+
+1. Basic Document Structure Elements:
+- <html>: The root element of an HTML document.
+- <head>: Contains metadata about the document, such as its title and links to scripts and stylesheets.
+- <title>: Sets the title of the document, shown in the browser tab.
+- <body>: The main content of the HTML document.
+- <meta>: Defines metadata such as the character set, description, keywords, and viewport settings.
+- <link>: Links to external resources, such as stylesheets.
+- <style>: Contains CSS styles for the document.
+- <script>: Embeds JavaScript code.
+
+2. Content Sectioning Elements:
+- <header>: Represents the header of a section or page.
+- <footer>: Represents the footer of a section or page.
+- <nav>: Defines navigation links.
+- <main>: Represents the main content of a document.
+- <section>: Represents a generic section of content.
+- <article>: Represents an independent piece of content.
+- <aside>: Represents content related to the main content, such as sidebars.
+- <h1> to <h6>: Headings, with <h1> being the most important and <h6> the least.
+- <address>: Defines contact information.
+- <figure>: Represents self-contained content, like images with captions.
+- <figcaption>: Provides a caption for the <figure> element.
+
+3. Text Content Elements:
+- <p>: Defines a paragraph.
+- <hr>: Inserts a horizontal rule (line).
+- <pre>: Represents preformatted text.
+- <blockquote>: Represents a block of quoted text.
+- <ol>: Ordered list.
+- <ul>: Unordered list.
+- <li>: List item.
+- <dl>: Description list.
+- <dt>: Term/name in a description list.
+- <dd>: Description of the term in a description list.
+- <a>: Defines a hyperlink.
+- <em>: Emphasized text (italics).
+- <strong>: Important text (bold).
+- <small>: Smaller text, often used for fine print.
+- <mark>: Highlighted text.
+- <del>: Deleted text (strikethrough).
+- <ins>: Inserted text (underline).
+- <sub>: Subscript text.
+- <sup>: Superscript text.
+- <br>: Line break.
+- <span>: Inline container for text or other elements.
+- <code>: Defines a piece of computer code.
+- <kbd>: Represents user input (keyboard input).
+- <samp>: Represents sample output from a computer program.
+- <var>: Represents a variable.
+
+4. Inline Text Elements:
+- <b>: Bold text.
+- <i>: Italic text.
+- <u>: Underlined text.
+- <bdo>: Overrides the current text direction.
+- <abbr>: Abbreviation.
+- <cite>: Cites a title of a work.
+- <q>: Short inline quotation.
+- <time>: Represents a specific time (or duration).
+
+5. Image and Multimedia Elements:
+- <img>: Embeds an image.
+- <figure>: Container for images, illustrations, etc.
+- <figcaption>: Caption for a <figure>.
+- <audio>: Embeds sound content.
+- <video>: Embeds video content.
+- <source>: Specifies multiple media resources for media elements like <video> and <audio>.
+- <track>: Specifies text tracks for <video> and <audio>.
+
+6. Embedded Content Elements:
+- <iframe>: Embeds another HTML document.
+- <embed>: Embeds external content, like plugins.
+- <object>: Embeds external content like multimedia, PDFs, etc.
+- <param>: Defines parameters for <object>.
+- <picture>: Contains multiple sources for responsive images.
+
+7. Scripting Elements:
+- <script>: Embeds or references JavaScript.
+- <noscript>: Defines content to be displayed if scripts are not supported or disabled.
+
+8. Demarcating Edits Elements:
+- <del>: Defines deleted text.
+- <ins>: Defines inserted text.
+
+9. Table Elements:
+- <table>: Defines a table.
+- <caption>: Defines a table caption.
+- <thead>: Groups the header content in a table.
+- <tbody>: Groups the body content in a table.
+- <tfoot>: Groups the footer content in a table.
+- <tr>: Table row.
+- <th>: Table header cell.
+- <td>: Table data cell.
+- <col>: Specifies column properties for each column within a <colgroup>.
+- <colgroup>: Groups columns in a table for formatting.
+
+10. Form Elements:
+- <form>: Represents a form.
+- <input>: Defines an input control.
+- <textarea>: Multi-line text input control.
+- <button>: Clickable button.
+- <select>: Drop-down list.
+- <option>: Option in a drop-down list.
+- <optgroup>: Group of related options in a drop-down list.
+- <label>: Defines a label for an <input> element.
+- <fieldset>: Groups related elements in a form.
+- <legend>: Caption for the <fieldset>.
+- <datalist>: Specifies a list of pre-defined options for input controls.
+- <output>: Represents the result of a calculation.
+
+11. Interactive Elements:
+- <details>: Creates a disclosure widget that users can open and close.
+- <summary>: Defines a visible heading for a <details> element.
+- <dialog>: Represents a dialog box or window.
+- <menu>: Defines a list of commands.
+
+12. Web Components:
+- <template>: Holds client-side content that won't be rendered when the page loads.
+- <slot>: A placeholder inside a web component that users can fill with their own markup.
+
+These are the core HTML elements you can use to structure and format your web pages. HTML5 introduced many of these elements, making it easier to create semantic, accessible, and well-structured documents.

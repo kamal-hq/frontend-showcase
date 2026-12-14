@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-style="coral">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auth UI Studio — Sign In &amp; Sign Up Showcase</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="studio-wrap">
+    <header class="theme-bar" role="tablist" aria-label="Authentication style presets">
+      <button type="button" class="style-pill active" data-style="coral">Coral Split Toggle</button>
+      <button type="button" class="style-pill" data-style="indigo">Indigo Curved Modern</button>
+      <button type="button" class="style-pill" data-style="neon">Cyber Neon Glow</button>
+      <button type="button" class="style-pill" data-style="cosmic">Cosmic Glass Card</button>
+    </header>
+
+    <div class="auth-stage" id="authCard">
+      <!-- Sign Up Panel -->
+      <div class="form-panel sign-up-panel">
+        <form class="auth-form" data-mode="Sign Up" novalidate>
+          <h1>Create Account</h1>
+          <div class="social-row">
+            <button type="button" class="social-btn" aria-label="Continue with Google"><i class="fa-brands fa-google"></i></button>
+            <button type="button" class="social-btn" aria-label="Continue with GitHub"><i class="fa-brands fa-github"></i></button>
+            <button type="button" class="social-btn" aria-label="Continue with LinkedIn"><i class="fa-brands fa-linkedin-in"></i></button>
+            <button type="button" class="social-btn" aria-label="Continue with Facebook"><i class="fa-brands fa-facebook-f"></i></button>
+          </div>
+          <span class="sub-caption">or use your email for registration</span>
+          <label class="field">
+            <input type="text" name="name" placeholder="Full name" required />
+          </label>
+          <label class="field">
+            <input type="email" name="email" placeholder="Email address" required />
+          </label>
+          <label class="field password-field">
+            <input type="password" name="password" placeholder="Password (min 6 chars)" required minlength="6" />
+            <button type="button" class="eye-btn" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+          </label>
+          <button type="submit" class="cta-btn">Sign Up</button>
+          <button type="button" class="mobile-switch" data-target="signin">Already have an account? Sign In</button>
+        </form>
+      </div>
+
+      <!-- Sign In Panel -->
+      <div class="form-panel sign-in-panel">
+        <form class="auth-form" data-mode="Sign In" novalidate>
+          <h1>Sign In</h1>
+          <div class="social-row">
+            <button type="button" class="social-btn" aria-label="Sign in with Google"><i class="fa-brands fa-google"></i></button>
+            <button type="button" class="social-btn" aria-label="Sign in with GitHub"><i class="fa-brands fa-github"></i></button>
+            <button type="button" class="social-btn" aria-label="Sign in with LinkedIn"><i class="fa-brands fa-linkedin-in"></i></button>
+            <button type="button" class="social-btn" aria-label="Sign in with Facebook"><i class="fa-brands fa-facebook-f"></i></button>
+          </div>
+          <span class="sub-caption">or use your email and password</span>
+          <label class="field">
+            <input type="email" name="email" placeholder="Email address" required />
+          </label>
+          <label class="field password-field">
+            <input type="password" name="password" placeholder="Password" required minlength="6" />
+            <button type="button" class="eye-btn" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+          </label>
+          <a href="#" class="forgot-link" id="forgotTrigger">Forgot your password?</a>
+          <button type="submit" class="cta-btn">Sign In</button>
+          <button type="button" class="mobile-switch" data-target="signup">Need an account? Sign Up</button>
+        </form>
+      </div>
+
+      <!-- Sliding Dual Overlay -->
+      <div class="overlay-container">
+        <div class="overlay">
+          <div class="overlay-panel overlay-left">
+            <h2>Welcome Back!</h2>
+            <p>Sign in with your personal credentials to jump right back into your workspace.</p>
+            <button type="button" class="ghost-btn" id="toSignIn">Sign In</button>
+          </div>
+          <div class="overlay-panel overlay-right">
+            <h2>Hello, Friend!</h2>
+            <p>Register with your details to explore all features and switch themes smoothly.</p>
+            <button type="button" class="ghost-btn" id="toSignUp">Sign Up</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-toast" id="authToast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

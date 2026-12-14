@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theme Switcher Studio — Dark &amp; Light Mode</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="studio">
+    <header class="studio-header">
+      <div>
+        <span class="eyebrow">THEME ENGINE · PREFERENCES SYNCED</span>
+        <h1>Dark &amp; Light Mode Studio</h1>
+        <p id="modeDescription">Midnight palette active with calibrated surface contrast and glow accents.</p>
+      </div>
+
+      <div class="control-cluster">
+        <button
+          type="button"
+          id="themeToggle"
+          class="theme-pill"
+          role="switch"
+          aria-checked="true"
+          aria-label="Toggle dark and light mode"
+        >
+          <span class="sky-stars" aria-hidden="true"></span>
+          <span class="thumb">
+            <span class="sun-moon"></span>
+          </span>
+          <span class="pill-text" id="pillLabel">Dark</span>
+        </button>
+
+        <div class="accent-picker" role="group" aria-label="Accent color">
+          <button type="button" class="swatch active" data-accent="blue" style="--sw:#3b82f6" title="Cobalt Blue"></button>
+          <button type="button" class="swatch" data-accent="amber" style="--sw:#f59e0b" title="Solar Amber"></button>
+          <button type="button" class="swatch" data-accent="emerald" style="--sw:#10b981" title="Emerald"></button>
+          <button type="button" class="swatch" data-accent="violet" style="--sw:#8b5cf6" title="Electric Violet"></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="preview-board" aria-label="Live component preview">
+      <div class="board-bar">
+        <span class="status-pill"><span class="dot"></span> <strong id="modeBadge">MIDNIGHT THEME</strong></span>
+        <span class="token-chip" id="contrastBadge">WCAG AA · 13.4:1 contrast</span>
+      </div>
+
+      <div class="cards-row">
+        <article class="metric-card">
+          <small>CSS Custom Properties</small>
+          <strong>6 Tokens</strong>
+          <p>Surface, card, border, muted text, ink, and accent transition smoothly together.</p>
+        </article>
+        <article class="metric-card">
+          <small>Persistence</small>
+          <strong id="storageStatus">Saved Local</strong>
+          <p>Respects OS color-scheme default and remembers user preference across reloads.</p>
+        </article>
+        <article class="metric-card">
+          <small>Shortcut</small>
+          <strong>Press "T"</strong>
+          <p>Switch instantly with keyboard or click the animated sky toggle pill above.</p>
+        </article>
+      </div>
+
+      <div class="sample-panel">
+        <div class="sample-copy">
+          <h2>Interactive Component Preview</h2>
+          <p>Inputs, action buttons, and status badges adapt live when either theme mode or accent hue changes.</p>
+        </div>
+        <form class="sample-form" onsubmit="event.preventDefault(); document.getElementById('saveToast').textContent = 'Preview settings applied!';">
+          <input type="text" value="Workspace Appearance" aria-label="Sample setting name" />
+          <button type="submit" class="btn-primary">Apply Accent</button>
+          <button type="button" class="btn-ghost" id="systemSyncBtn">Match System</button>
+        </form>
+        <div class="save-toast" id="saveToast"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

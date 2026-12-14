@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Samurai Arena — 2D Fighting Game</title>
+</head>
+<body>
+  <div class="Arena-Shell">
+    <div class="Top-Toolbar">
+      <div class="Title-Badge">
+        <span class="Dot"></span>
+        <strong>SAMURAI ARENA</strong>
+      </div>
+      <div class="Toolbar-Actions">
+        <div class="Mode-Switch" role="group" aria-label="Game mode">
+          <button type="button" id="modeAiBtn" class="active">1P vs AI</button>
+          <button type="button" id="mode2pBtn">2P Local</button>
+        </div>
+        <button type="button" id="rematchBtn" class="Tool-Btn">Rematch (R)</button>
+      </div>
+    </div>
+
+    <div class="Main-Container">
+      <div class="Sub-Container">
+        <div class="Fighter-Side">
+          <div class="Fighter-Label">
+            <strong>SAMURAI MACK</strong>
+            <span id="p1HpLabel">100 HP</span>
+          </div>
+          <div class="Player-Health">
+            <div id="playerHealth"></div>
+            <div class="playerHealthBar"></div>
+          </div>
+        </div>
+
+        <div class="Timer" id="timerDisplay">60</div>
+
+        <div class="Fighter-Side right">
+          <div class="Fighter-Label">
+            <span id="p2HpLabel">100 HP</span>
+            <strong id="p2Name">KENJI (AI)</strong>
+          </div>
+          <div class="Enemy-Health">
+            <div id="enemyHealth"></div>
+            <div class="enemyHealthBar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="Message" id="matchOverlay">
+        <span id="matchResultText"></span>
+        <button type="button" class="Restart-Btn" id="overlayRematchBtn">Play Again</button>
+      </div>
+
+      <canvas id="gameCanvas" width="1024" height="576"></canvas>
+
+      <div class="Controls-HUD">
+        <span><b>P1:</b> A / D Move · W Jump · Space Light · S Heavy</span>
+        <span id="p2ControlsHint"><b>P2 AI:</b> Switch to 2P Local to play ← / → · ↑ · ↓ / Enter</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/utilities.js"></script>
+  <script src="JS/classes.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

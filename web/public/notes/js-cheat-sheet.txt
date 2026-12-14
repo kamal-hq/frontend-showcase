@@ -1,0 +1,340 @@
+JAVASCRIPT QUICK CHEAT SHEET
+
+Variables and Data types:
+
+VARIABLES is JS:  Variables are containers for data
+
+Variable Rules:
+	1- Variables names are case sensitive; "a" & "A" is different.
+	2- Only letters, digits, underscore, (_) and $ is allowed, (not even space).
+	3- Only a letter. underscore (_) or $ should be 1st character.
+	4- Reserved words cannot be variables names.
+
+let, const & var:
+	Var : Variable can be re-declared & updated. A global scope variable. (not used today)
+	let : Variable cannot be re-declared but can be updated. A block scope variable.
+	const : Variable cannot be re-declared or updated. A block scope variable.
+
+Data Types in JS:
+Number, String, Boolean, Undefined, Null, Bigint, symbol
+
+Operators and conditional statements:
+
+Comments in JS:
+Part of code which is not executed
+
+Opeators in JS:
+Used to perform some operations on data.
+
+Arithmetic Operators:  (+, -, *, /)
+	1- Modules(%)
+	2- Exponentiation(**)
+	3- Increment(++) uniary operators
+	4- Decrement(--)
+
+Assignments Operators: (=, +=, -=, *=, %=, **=)
+
+Comparison Operators:
+            1- equal to ==,
+            2- equal to & type ===,
+            3- not equal to !=,
+            4- not equal to & type !==
+            5- greater than >
+            6- greater than equal to >=
+            7- less than <
+            8- less than equal to <=
+
+Logical Operators:
+            1- Logical AND &&
+            2- Logical OR ||
+            3- Logical NOT !
+
+Loops and Strings:
+
+Loops in JS:
+Loop are used to execute a piece of code again and again
+
+Types of Loops:
+	1- for
+	2- while
+	3- do-while
+	4- for-of
+	5- for-in
+
+Strings in JS:
+String is a sequence of characters used to represent text.
+
+Template literals in JS:
+A way to have embedded expressions in string.
+`this is a template literal`
+
+String Interpolation:
+To create string by doing substitution of placeholders
+`string text $[expression]string text`
+
+Escape characters (\n, \t)
+
+String Methods/functions In JS:
+These are built-in functions to manipulate a string
+	1- str.toUpperCase()
+	2- str.toLowerCase()
+	3- str.trim() //Removes White-Spaces
+	4- str.slice(start,end?) // returns part of string
+	5- str.concat(str2) // joins str2 with str1
+	7- str.replace(searchVal,newVal)
+	8- str.charAt(idx)
+
+Array in JS:    mutable
+Collection of items
+
+Array Indices/index:
+arr[0], arr[1], arr[2],
+
+Looping over an Array:
+Print all elements of an array
+
+Array Methods:
+	1- push() : add to end
+	2- pop() : delete from end & return
+	3- toString() : converts array to string
+	4- concat() : joins multiple arrays and returns a new array
+	5- unshift() : works like push but add on start
+	6- shift() : works like pop but delete and return from start
+	7- slics() : returns a piece of array         [slice(startidx,endidx);]
+	8- splice() : change orignal array (add, remove, replace)      [splice(startidx, delCount, newEl1,..);]
+
+Functions in JS:      saves from redundancy
+Block of code that performs a specific task, can be invoked whenever needed
+
+1. Function Defination:
+2. Function call/Invoke:
+
+For-Each Loop in Arrays:   (Methods)  (Higher order function/Method)
+arr.forEach(callBackFunction)
+CallBackFunction : Here, its a function to execute for each element in the array
+*A callback is a function passed as an argument to another functiion.*
+
+Some More Array Methods:
+1- Map : Cretes a new array with  the result of some operatins. The value its callback returns are used to form a new array
+2- Filter : Creates a new array of element that gives true for a condition/filter.
+Eg: All even elements
+3- Reduce : Performs some operations & reduce the array to a single va;ue. It returns that single value.
+
+DOM -Document Object Model:    Part-1
+
+Window Object:
+The window object represents an open window in a breser. it is browser's object (not JavaScript's) & is automaticaly created by the browser.
+Its a global object with lots of properties & methods.
+
+What is DOM?
+When a web page is loaded, the browser creates a Document Object Model (DOM) of the page
+
+Window = document = HTML = Head/Body = etc   // all are NODES (text/comment/nodes)
+
+DOM Manupulation:
+1- Select with ID
+document.getElementById("myId")
+2- Selecting with class
+document.getElementsByClassName("myClass")
+3- Selecting with tag
+document.getElementByTagName("p")
+4- Query Selector   (Advance and most used)
+document.querySelector("myId / myClass / tag")         //returns first element
+document.querySelectorAll("myId / myClass / tag")     //returns a NodeList
+
+Properties:
+	tagName : returns tag for element nodes
+	innerText : returns the text content of the element and all its children
+	innerHTML : returns the plain text or HTML conteents in the element
+	textContent : returns textual content even for hidden elements
+
+DOM -Document Object Model:   Part-2
+
+Attributes:
+getAttribute(attr) :  //to get the attribute value
+setAttribute(attr, value) :  //to set the attribute value
+
+Style:
+node.style
+
+Insert Elements:       (apppendChild/removeChild)
+let el = document.createElement("div");
+	1- node.append(el)   :  //adds at the end of node (inside)
+	2- node.prepend(el) :  //adds at the start of node (inside)
+	3- node.before(el) :  //adds before the node (outside)
+	4- node.after(el) :  //adds after the node (outside)
+
+Delete Element:
+node.remove() : //removes the node
+
+Events in JS:
+The change on the state of an object is known as Events
+Events are fired to notify code of "interesting changes" that may affect code Execution
+
+	1- Mouse events (click, double click etc)
+	2- Keyboard events (keypress, keyup, keydown)
+	3- Form events (submmit etc..)
+	4- Print events & many more
+
+		node.event = () => {
+		    //handle here
+		}
+
+Event Object:
+It is a special object that has details about the event.
+All event handlers have access to the Event Object's properties and methods.
+
+		node.event = (e) => {
+		    //handle here
+		}
+
+e.target, e.type, e.clientX, e.clientY
+
+Events Listners:
+node.addEventListner(event, callback);
+node.removeEventListner(event, callback);
+*Note: the callback reference should be same to remove
+
+Prototypes In JS:
+A JavaScript object is an entity having state and behaviour (properties and methods)
+JS objects have a special property called prototype.
+We can set prototype using __proto__
+
+*If object & prototype have same method.
+Object's method will be used.
+
+(this.marks => for student.marks)
+
+Classes in JS:
+Class is a progam-code templete for creating objects.
+Those objects will have some state (variable) & some behaviour (function) inside it.
+	Constructer()method is:
+	1- Automatically invoked by new
+	2- initializes object
+
+		class MyClass {
+		    construtor(){...}
+		    myMethod(){...}
+		}
+
+		let myObj = new MyClass();
+
+Inheritance in JS:
+Inheritance is passing down properties & methods from parent class to child class.
+
+		class Parent {
+
+		}
+
+		class Child extends Parent {
+
+		}
+
+*If Child & Parent have same method, Child's method will be used. [Method Overriding]
+
+Super Keywords:
+The super Keyword is used to call the constructor of its parent class to access the parent's properties and methods.
+
+	super(args) //calls Parent's constructor
+	super.parentMethod(args)
+
+Error Handling:   (extra concept)
+try-catch
+
+	try {
+	    ...normal code
+	    } catch (err) {//err is error object
+	    ...handling error
+	    }
+
+What this chapter is about?
+async await >> promise chains >> callback hell
+
+Sync in JS:
+Synchronouns: means the code runs in a particular sequence of instuctions given in the program.
+Each instruction waits for the previous instruction to complete its execution.
+
+Asynchronous: due to synchoronus programing sometimes imp instuctions get blocked due to some previous instuctions, which causes a delay in the UI.
+Asynchoronus code execution allows to execute next instructions immediately and doesn't block the flow.
+
+Callbacks:
+A callback is a function passed as an argument to another function.
+
+Callback Hell: Nested callbacks stacked below one another forming a pyramid structure.
+(Pyramid of Doom)
+This style of programing becomes difficult to understand & manage.
+
+Promises:
+It is for "eventual" completion of task. It is an object in JS.
+It is a solution to callback hell.
+
+let promise = new Promise((resolve,reject) => {....})  //function with 2 handlers
+
+*resolve & reject are callback provided by JS
+
+States =>
+A JavaScript Promise object can be:
+	1-Pending : the result is undefined
+	2-Fulfilled : the result is value (fullfiled)	resolve(result)
+	3-Rejected : the result is an error object	reject(error)
+
+*Promise has state (pending, fullfiled) & some result (result for resolve &  error for reject).
+
+.then() & .catch()
+1- promise.then((res) => {...})
+2- promise.catch((err) => {...})
+
+Promise Chains:
+// Promise Chains
+i.e,
+getData(1)
+.then((res) => {
+	return getData(2);
+})
+.then((res) => {
+	return getData(3);
+})
+.then((res) => {
+	console.log(res);
+})
+
+Async-Await
+async function always returns a promise.
+
+async function myFunc() {...}
+awaits pauses the execution of its surrounding async function until the promise is settled.
+
+IIFE: Immediate Invoked Function Expression
+IIFE is a function that is called immidiately as soon as it is defined.
+1-
+(function () {
+	//...
+})();
+
+2-
+(() => {
+	//...
+})();
+
+3-
+(async () => {
+	//...
+})();
+
+Fetch API:
+THe fetch API provides an interface for fetching (sending/reciving) resources.
+It uses Request and Response objects.
+The fetch() method is used to fetch a resource(data).
+
+let promise = fetch(url.[options])
+
+Underatanding Terms:
+AJAX : is Asynchronous JS & XML
+JSON : is JavaScript Object Notation
+json() method : returns a second promise that resolves with the result of parsing the response body text as JSON.(Input is JSON, output is JS object)
+
+Request & Response:       POST //H.W
+HTTP Verbs  //Hyper Text Transfer Protocol  (Get, Post, Head, Put, Delete, Connect, Patch, Trace, Options, etc)
+Response Status Code
+
+*HTTP response headers also contain datails about the responses, such as content type, HTTP status code etc.

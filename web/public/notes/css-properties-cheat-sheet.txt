@@ -1,0 +1,103 @@
+CSS PROPERTIES, SELECTORS & UNITS REFERENCE
+
+1. CSS Properties:
+
+Basic Text and Font Properties:
+- color: Sets the text color.
+- font-family: Specifies the font of the text.
+- font-size: Specifies the size of the text.
+- font-weight: Sets the weight (boldness) of the text.
+- font-style: Sets the style of the font (e.g., normal, italic).
+- text-align: Aligns the text (e.g., left, right, center).
+- text-decoration: Adds decoration to text (e.g., underline, overline, line-through).
+- text-transform: Transforms text (e.g., uppercase, lowercase).
+- line-height: Sets the height of lines of text.
+- letter-spacing: Sets the space between characters.
+- word-spacing: Sets the space between words.
+- text-indent: Indents the first line of text.
+
+Box Model Properties:
+- width, height: Sets the width and height of an element.
+- padding: Sets the padding inside the element.
+- margin: Sets the space outside the element.
+- border: Sets the border of an element.
+- border-radius: Rounds the corners of the border.
+- box-sizing: Defines how the width and height of an element are calculated.
+- overflow: Specifies how to handle content that overflows the element’s box (e.g., hidden, scroll).
+
+Background Properties:
+- background-color: Sets the background color.
+- background-image: Sets a background image.
+- background-size: Sets the size of the background image.
+- background-repeat: Sets how the background image repeats.
+- background-position: Sets the starting position of a background image.
+- background-attachment: Sets whether a background image scrolls with the page or is fixed.
+
+Positioning Properties:
+- position: Sets the positioning method (e.g., static, relative, absolute, fixed, sticky).
+- top, right, bottom, left: Sets the offset for positioned elements.
+- z-index: Sets the stack order of elements.
+
+Flexbox Properties:
+- display: Sets the display behavior (e.g., block, inline, flex, grid).
+- flex-direction: Sets the direction of flex items (e.g., row, column).
+- justify-content: Aligns flex items along the main axis.
+- align-items: Aligns flex items along the cross axis.
+- align-content: Aligns flex lines within a flex container.
+- flex-wrap: Specifies whether flex items should wrap.
+- flex-grow: Defines how much a flex item should grow.
+- flex-shrink: Defines how much a flex item should shrink.
+- flex-basis: Sets the initial size of a flex item.
+- order: Specifies the order of flex items.
+
+Grid Properties:
+- grid-template-columns, grid-template-rows: Defines the columns and rows of a grid.
+- grid-column-gap, grid-row-gap: Sets the space between columns and rows.
+- grid-template-areas: Defines grid areas.
+- grid-area: Assigns grid items to areas.
+- align-items, align-content, justify-items, justify-content: Aligns grid items.
+
+Animation and Transition Properties:
+- transition: Defines the transition between states.
+- transition-property: Specifies which properties will be animated.
+- transition-duration: Sets the duration of the transition.
+- transition-timing-function: Specifies the speed curve of the transition.
+- animation: Shorthand for animating elements.
+- animation-name: Specifies the name of the keyframes.
+- animation-duration: Sets how long the animation lasts.
+- animation-timing-function: Sets the speed curve of the animation.
+- animation-delay: Sets a delay before the animation starts.
+- animation-iteration-count: Sets the number of times the animation should repeat.
+
+Other Common CSS Properties:
+- display: Specifies the display behavior of an element.
+- visibility: Shows or hides elements.
+- opacity: Sets the transparency level.
+- cursor: Specifies the type of cursor.
+- float: Specifies how an element should float.
+- clear: Specifies what should be cleared next to the floated elements.
+- content: Used with ::before and ::after pseudo-elements.
+
+2. CSS Selectors:
+- Universal Selector: * selects all elements.
+- Type Selector: Selects elements of a given type, e.g., div.
+- Class Selector: Selects elements with a specific class, e.g., .classname.
+- ID Selector: Selects an element with a specific ID, e.g., #idname.
+- Attribute Selector: Selects elements based on attributes, e.g., [type="text"].
+- Pseudo-class Selector: Selects elements based on their state, e.g., :hover, :focus.
+- Pseudo-element Selector: Selects part of an element, e.g., ::before, ::after.
+
+3. CSS Values and Units:
+- Lengths: px, em, rem, %, vh, vw.
+- Colors: Named colors, Hex (#ffffff), RGB (rgb(255, 255, 255)), RGBA, HSL.
+- Keywords: inherit, initial, unset, auto, none.
+
+4. CSS Media Queries:
+- Syntax: @media rules to apply styles based on conditions like screen size, orientation, etc.
+  - Examples: @media (max-width: 600px), @media (orientation: landscape).
+
+5. CSS Functions:
+- Color Functions: rgb(), rgba(), hsl(), hsla().
+- Transform Functions: translate(), rotate(), scale().
+- URL Function: url() for linking to resources like images.
+- Calc Function: calc() for calculations within CSS.
